@@ -1,1 +1,1 @@
-Welcome to the germinate wiki!
+Welcome to the Germinate wiki!
