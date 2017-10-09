@@ -195,4 +195,9 @@ We will now explain the individual elements of the XML file:
 
 <dl>
 <dt><code>menu</code></dt><dd>The root element of the XML file.</dd>
+<dt><code>item</code></dt><dd>This is used for any menu element. This can either be a link to an actual page, or a submenu.</dd>
+<dt><code>item key</code></dt><dd>If this item represents an actual Germinate page (cf. Section [[Features]]) then this has to be the name of the page. If this item is a sub-menu, then this has to be a unique id.</dd>
+<dt><code>item icon</code></dt><dd>The icon that should be used for this menu item. It has to be one of the icons from https://materialdesignicons.com/. They are all prefixed with "<code>mdi-</code>". If no icon is provided, no icon will be shown.</dd>
+<dt><code>label</code></dt><dd>Labels are used as the text content of the menu item, i.e. what the user will see. Every item has to provide this information for ALL of the supported languages (cf. Section [[Customization]]).</dd>
+<dt><code>label key</code></dt><dd>The locale of the supported language.</dd>
 </dl>
