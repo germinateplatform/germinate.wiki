@@ -270,6 +270,7 @@ TODO
 <dt>Content</dt><dd>This page offers various kinds of trials data visualization. The user can generate and download charts as well as export the data to a tab-delimited data file.</dd>
 <dt>Page name</dt><dd><code>trials-data</code></dd>
 <dt>Used data</dt><dd><code>countries, datasets, experiments, experimenttypes, germinatebase, locations, locationtypes, phenotypedata, phenotypes, treatments, trialseries, units</code></dd>
+<dt>URL parameter</dt><dd><code>trialsDatasetIds</code> The id of the trials dataset.</dd>
 </dl>
 
 ### Trials datasets
