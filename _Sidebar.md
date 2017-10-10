@@ -1,16 +1,22 @@
 # Content
 
-- [[Introduction]]
-- [[Configuration]]
-- [[Germinate Gatekeeper]]
-- [[Features]]
-- [[Structure]]
-- [[Customization]]
-- [[Data Import]]
-- [[Statistics]]
-- [[Troubleshooting]]
-- [[Funding]]
-- [[Technologies]]
+## User Documentation
+  - [[Overview]]
+  - [[Functionality]]
+  - [[Data Types]]
+
+## Administrator Documentation
+  - [[Introduction]]
+  - [[Configuration]]
+  - [[Germinate Gatekeeper]]
+  - [[Features]]
+  - [[Structure]]
+  - [[Customization]]
+  - [[Data Import]]
+  - [[Statistics]]
+  - [[Troubleshooting]]
+  - [[Funding]]
+  - [[Technologies]]
 
 # Misc
 
