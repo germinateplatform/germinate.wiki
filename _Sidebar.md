@@ -11,3 +11,7 @@
 - [[Troubleshooting]]
 - [[Funding]]
 - [[Technologies]]
+
+# Misc
+
+- [[Release Notes]]
