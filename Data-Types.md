@@ -41,14 +41,17 @@ After selecting a dataset (or multiple datasets), you will have the choice betwe
 ## Location Data
 Whether you are interested in geographic locations at which accessions have been collected or where trials have been conducted, location data is one of the central data types in Germinate and we put a lot of thought into how we display this information and how we can make it available.
 
-[[images/data-types-location-search-point.png]]
-[[images/data-types-location-search-polygon.png]]
+Point | Polygon
+:----:|:------:
+[[images/data-types-location-search-point.png]] | [[images/data-types-location-search-polygon.png]]
 
 Location information can be used to filter down accessions by country, region, site name, latitude, longitude or even elevation. The geographic search page allows you to search for accessions or locations based on a point of interest query (figure above) or a custom polygon search (figure above). The results are shown below the map grouped into accessions and locations.
 
-[[images/data-types-locations-clustered.png]]
-[[images/data-types-locations-heatmapped.png]]
-[[images/data-types-locations-treemapped.png]]
+Clustered | Heatmapped
+:--------:|:---------:
+[[images/data-types-locations-clustered.png]] | [[images/data-types-locations-heatmapped.png]]
+Treemapped | 
+[[images/data-types-locations-treemapped.png]] | 
 
 The locations page displays the location data in different ways. The locations are clustered in first figure above, visualized utilizing a heat map in the second figure above and structured in a treemap in the third figure above. All of these visualizations are interactive, so feel free to zoom in and out and select items.
 
