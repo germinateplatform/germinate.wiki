@@ -7,6 +7,7 @@
 
 ## Administrator Documentation
   - [[Introduction]]
+  - [[Setup]]
   - [[Configuration]]
   - [[Germinate Gatekeeper]]
   - [[Features]]
