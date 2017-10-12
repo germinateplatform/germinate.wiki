@@ -7,7 +7,7 @@ In this section, we will explain how to get Germinate up and running. There are 
 We try to keep the requirements of Germinate as basic as possible. In order to run Germinate you will need to have the following applications available on your server:
 
  - **Apache Tomcat** (8.0.47 or above) to run the web application
- - **Java** (8 or above) to run Apache Tomcat and the {\germinate} server side code
+ - **Java** (8 or above) to run Apache Tomcat and the Germinate server side code
  - **MySQL** (or **MariaDB**) (5.6.1 or above) database to hold the data
 
 Please make sure that you have the required applications installed before continuing.
@@ -92,7 +92,7 @@ Detailed information about the script are available on our website at:
 
 **https://ics.hutton.ac.uk/germinate/download-germinate/**
 
-## Deploying an existing {\germinate} .war file
+## Deploying an existing Germinate .war file
 
 In case you have been provided with compiled versions of Germinate and Gatekeeper in the form of a `.war` file each as well as their database counterparts in your MySQL installation, then all you need to do is deploy them to Tomcat.
 
