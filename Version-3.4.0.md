@@ -69,7 +69,8 @@
 - **ADD**: Added collaborator tables to the database. This means that you can now define multiple collaborators for each dataset. A collaborator can be associated with multiple datasets. The collaborators are shown by clicking on the people icon in the datasets table.
 - **ADD**: Added `location_name` column to phenotype data export.
 - **CHG**: Replaced old table filtering interface with a new version that allows more types of filtering while still maintaining the ones the old one had.
-- **DEL**: Removed changelog information from repository. This is now available on the GitHub wiki. Closes #12.
+- **DEL**: Removed changelog information from repository. This is now available on the GitHub wiki.
+- **ADD**: Added marked item list indicator to tables. Closes #12.
 - **CHG**: Included LICENSE file in the generated .war file.
 - **CHG**: Aligned all the `created_on` and `updated_on` columns to have the same type, to auto update and to default to `CURRENT_TIMESTAMP`.
 
