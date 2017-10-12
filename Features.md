@@ -137,7 +137,7 @@ This section gives an overview of all the pages that are available for Germinate
 
 ### Dataset Overview
 <dl>
-<dt>Content</dt><dd>This page shows all the datasets within {\germinate} independent of their type in one table.</dd>
+<dt>Content</dt><dd>This page shows all the datasets within Germinate independent of their type in one table.</dd>
 <dt>Page name</dt><dd><code>dataset-overview</code></dd>
 <dt>Used data</dt><dd><code>allelefrequencydata, attributedata, attributes, climatedata, climates, collaborators, compounddata, compounds, datasets, datasetstates, datasetpermissions, germinatebase, experiments, experimenttypes, phenotypedata, phenotypes, units</code></dd>
 </dl>
