@@ -227,6 +227,7 @@ operators.greater.than.equals=Greater than or equals
 operators.less.than.equals=Less than or equals
 widget.group.member.upload.select.column=Select database column
 widget.marked.item.list.clear.confirm=Are you sure you want to clear the marked item list?
+column.accessions.synonym=Synonyms
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
