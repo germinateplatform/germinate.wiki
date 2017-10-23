@@ -73,6 +73,7 @@
 - **ADD**: Added marked item list indicator to tables. Closes #12.
 - **CHG**: Included LICENSE file in the generated .war file.
 - **CHG**: Aligned all the `created_on` and `updated_on` columns to have the same type, to auto update and to default to `CURRENT_TIMESTAMP`.
+- **ADD**: Added synonyms to accessions tables. This allows sorting and filtering based on the synonyms.
 
 ## Migrating from 3.3.2 to 3.4.0:
 
