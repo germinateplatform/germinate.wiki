@@ -73,7 +73,8 @@
 - **ADD**: Added marked item list indicator to tables. Closes #12.
 - **CHG**: Included LICENSE file in the generated .war file.
 - **CHG**: Aligned all the `created_on` and `updated_on` columns to have the same type, to auto update and to default to `CURRENT_TIMESTAMP`.
-- **ADD**: Added synonyms to accessions tables. This allows sorting and filtering based on the synonyms.
+- **ADD**: Added synonyms to accessions tables. This allows filtering based on the synonyms.
+- **ADD**: Added synonyms to marker tables. This allows filtering based on the synonyms.
 
 ## Migrating from 3.3.2 to 3.4.0:
 
@@ -229,6 +230,7 @@ operators.less.than.equals=Less than or equals
 widget.group.member.upload.select.column=Select database column
 widget.marked.item.list.clear.confirm=Are you sure you want to clear the marked item list?
 column.accessions.synonym=Synonyms
+column.markers.synonyms=Synonyms
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
