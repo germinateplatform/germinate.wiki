@@ -78,6 +78,7 @@
 
 ## Migrating from 3.3.2 to 3.4.0:
 
+- MySQL 5.6.5 or above is now required to run Germinate.
 - Add the following lines to your `Germinate.gwt.xml` file in your `instance-stuff` folder:
 
 ```xml
