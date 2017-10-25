@@ -23,14 +23,15 @@ Germinate uses third-party software libraries to extend its functionality. The f
 ## Web frameworks
 
 <dl>
-<dt>Bootstrap</dt><dd>Bootstrap is one of the most popular web front-end frameworks out there. It provides HTML- and CSS-based templates for interface components and layouts alongside JavaScript extensions for additional functionality.<a href="https://github.com/twbs/bootstrap">https://github.com/twbs/bootstrap</a></dd>
+<dt>Bootstrap</dt><dd>Bootstrap is one of the most popular web front-end frameworks out there. It provides HTML- and CSS-based templates for interface components and layouts alongside JavaScript extensions for additional functionality. <a href="https://github.com/twbs/bootstrap">https://github.com/twbs/bootstrap</a></dd>
+<dt>Bootstrap-xxs</dt><dd>Bootstrap-xxs adds a smaller size to Bootstrap's grid system. <a href="https://github.com/auipga/bootstrap-xxs">https://github.com/auipga/bootstrap-xxs</a></dd>
 </dl>
 
 ## Font frameworks
 
 <dl>
 <dt>Font Awesome</dt><dd>This is a truly awesome framework containing loads of pictographic icons that we use throughout Germinate. They are fully scalable which makes them a perfect replacement for raster images. <a href="https://github.com/FortAwesome/Font-Awesome">https://github.com/FortAwesome/Font-Awesome</a></dd>
-<dt>Material Design Icons</dt><dd>Material Design Icons is an icon set inspired by Google's Material Design guidelines. We use it in addition to Font Awesome within Germinate.<a href="https://github.com/Templarian/MaterialDesign">https://github.com/Templarian/MaterialDesign</a></dd>
+<dt>Material Design Icons</dt><dd>Material Design Icons is an icon set inspired by Google's Material Design guidelines. We use it in addition to Font Awesome within Germinate. <a href="https://github.com/Templarian/MaterialDesign">https://github.com/Templarian/MaterialDesign</a></dd>
 </dl>
 
 ## Java libraries
