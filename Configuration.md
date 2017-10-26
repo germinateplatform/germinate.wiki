@@ -135,7 +135,7 @@ The menu of Germinate can be defined in XML format. We will explain this format 
 
 ```xml
 <menu>
-	<item key="home" icon="mdi-home-circle">
+	<item key="home" icon="mdi-home-outline">
 		<label key="en_GB">Home</label>
 		<label key="de_DE">Home</label>
 	</item>
