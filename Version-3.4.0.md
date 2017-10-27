@@ -75,6 +75,15 @@
 - **CHG**: Aligned all the `created_on` and `updated_on` columns to have the same type, to auto update and to default to `CURRENT_TIMESTAMP`.
 - **ADD**: Added synonyms to accessions tables. This allows filtering based on the synonyms.
 - **ADD**: Added synonyms to marker tables. This allows filtering based on the synonyms.
+- **DEL**: Removed documentation from repository. This is now available on the GitHub wiki.
+- **ADD**: Added useful links to the about Germinate page.
+- **CHG**: Added xxs device size to Bootstrap.
+- **CHG**: Minor layout changes.
+- **ADD**: Added marked item buttons to charts.
+- **CHG**: Replaced FancyBox with Ekko Lightbox. Fancybox uses GPL3, so we can't use it, Ekko Lightbox uses MIT.
+- **FIX**: Fixed issue where parallax banner would show up even when disabled.
+- **ADD**: Added units column to phenotype stats table.
+- **FIX**: Fixed link in groups table leading to the wrong page.
 
 ## Migrating from 3.3.2 to 3.4.0:
 
