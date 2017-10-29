@@ -45,6 +45,8 @@ GoogleAnalytics.TrackingId=<the google analytics tracking id>
 
 CookieNotifier.Enabled=<should the cookie notifier for EU cookie law be enabled?>
 
+Germinate.Build.Additional.Locales=<any additional locales that you would like to support>
+
 Germinate.Template.CustomMenu=<the custom menu structure in XML format>
 
 Germinate.Template.CategoricalColors=<colors used for some of the charts>
@@ -99,6 +101,7 @@ We will now explain the meaning and possible settings of all the items. Non-opti
 <dt><code>Germinate.HideIdColumns</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the internal id column will be hidden from all tables.</dd>
 <dt><code>Germinate.Gallery.Images.Per.Page</code> [x &isin; N+], default: 16</dt><dd>This setting determines how many images are shown per page on the gallery page.</dd>
 <dt><code>Germinate.Gallery.Make.Thumbnails.Square</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the automatically generated thumbnails of images will be square to keep a uniform look across all thumbnails. The default is <code>false</code> to keep it consistent with previous versions.</dd>
+<dt><code>Germinate.Build.Additional.Locales</code>* [CSV]</dt><dd>A comma separated list of additional locales that you would like to support. See section [[Configuration]] for more details.</dd>
 <dt><code>Germinate.Template.CustomMenu</code>&deg; [XML]</dt><dd>This allows you to customize the main menu of Germinate. Please consult Section ["Germinate Menu"](#custom-menu)) for more details and an example.</dd>
 <dt><code>Germinate.Template.CategoricalColors</code> [CSV(HEX)], default: <code>#1f77b4,#ff7f0e,#2ca02c,#d62728,#9467bd,#8c564b,#e377c2,#7f7f7f,#bcbd22,#17becf</code></dt><dd>A list of comma separated HEX color values (including the hash) that are used to color categories in some of the charts.</dd>
 <dt><code>Germinate.Template.GradientColors</code> [CSV(HEX)], default: <code>#000000,#570000,#ff0000,#ffc800,#ffff00,#ffffff</code></dt><dd>A list of comma separated HEX color values (including the hash) that are used for gradients (low to high).</dd>
