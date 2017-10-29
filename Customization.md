@@ -62,12 +62,12 @@ Calling `welcomeMessage("Joe Bloggs", "Wednesday");` will result in "Hello Joe B
 We have seen how to add content to existing languages in the previous section. Now we will show how to add a completely new language to the application. To ensure neutrality, we selected Switzerland and will use the language of Swiss German. 
 The locale id of Swiss German is `de_CH`. The first part represents the language (`de` = Deutsch which is German for "German") and the second part represents the country (`CH` = Confoederatio Helvetica which is Latin for "Swiss Confederation").
 
-Navigate to your configuration folder located at `instance-stuff/<project.name>` and create a new file called `Text_de_CH.properties`. Now copy the whole content of one of the fully translated other languages into this file and substitute all of the text with its appropriate translation.
+Navigate to your configuration folder located at `instance-stuff/<project.name>/i18n` and create a new file called `Text_de_CH.properties`. Now copy the whole content of one of the fully translated other languages into this file and substitute all of the text with its appropriate translation.
 
-Finally, open the file `instance-stuff/<project.name>/Germinate.gwt.xml` and add this line:
+Finally, open the file `instance-stuff/<project.name>/config.properties` and add this line:
 
-```xml
-<extend-property name="locale" values="de_CH" />
+```ini
+Germinate.Build.Additional.Locales=de_CH
 ```
 
 After compiling and deploying the project, you should be able to select the new localization from the language selector at the top of the page.
