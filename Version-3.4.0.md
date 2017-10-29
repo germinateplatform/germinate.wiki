@@ -84,10 +84,12 @@
 - **FIX**: Fixed issue where parallax banner would show up even when disabled.
 - **ADD**: Added units column to phenotype stats table.
 - **FIX**: Fixed link in groups table leading to the wrong page.
+- **ADD**: Added code to the build process that makes defining a custom `Germinate.gwt.xml` file redundant. Use the `Germinate.Build.Additional.Locales` property in the `config.properties` file to define the locales you want to support in addition to `en_GB`.
 
 ## Migrating from 3.3.2 to 3.4.0:
 
 - MySQL 5.6.5 or above is now required to run Germinate.
+- Defining a custom `Germinate.gwt.xml` file is no longer required and supported. Use the `Germinate.Build.Additional.Locales` property in the `config.properties` file to define the locales you want to support in addition to `en_GB`. Refer to the documentation (Section [[Customization]]) for more details.
 - Add the following lines to your `Germinate.gwt.xml` file in your `instance-stuff` folder:
 
 ```xml
