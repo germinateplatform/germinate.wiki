@@ -1,6 +1,6 @@
 # Structure
 
-In this section, we will explain the structure of the Germinate project. This includes the folder structure of the Git?Hub project as well as the structure of the deployed product. Afterwards we will provide information about the structure of the database itself.
+In this section, we will explain the structure of the Germinate project. This includes the folder structure of the GitHub project as well as the structure of the deployed product. Afterwards we will provide information about the structure of the database itself.
 
 ## GitHub project
 
@@ -19,22 +19,6 @@ The other files in your project folder are the most important ones. They define 
 
 #### `config.properties`
 `config.properties` is the file you have already read about in Section [[Configuration]]. It is used to define how to connect to the database, where to find Flapjack and R, which title to use for Germinate and so on.
-
-#### `Germinate.gwt.xml`
-`Germinate.gwt.xml` is a very technical file. It should be left alone unless you have a good working knowledge of the GWT Web Toolkit. There is, however, one thing in here that is easily to configure which are the supported languages.
-
-An example of the internationalization properties can be found below:
-
-```xml
-<!-- Internationalizations -->
-<extend-property name="locale" values="en_GB" />
-<extend-property name="locale" values="de_DE" />
-<set-property-fallback name="locale" value="en_GB" />
-```
-
-The `extend-property` entries list the supported language, or more exact, the locales. In this case, we support German and British English. You can add any locale you want to this file as long as you also provide a language properties file of the form `Text_xx_XX.properties`.
-
-The `set-property-fallback` entry defines the default locale as well as the locale that is used if an unsupported locale is requested. It has to be one of the previously defined locales. In this case we use British English.
 
 #### web.xml
 Every Java web developer will be familiar with this file. We will give a short explanation of the content here.
