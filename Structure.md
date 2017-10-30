@@ -20,30 +20,6 @@ The other files in your project folder are the most important ones. They define 
 #### `config.properties`
 `config.properties` is the file you have already read about in Section [[Configuration]]. It is used to define how to connect to the database, where to find Flapjack and R, which title to use for Germinate and so on.
 
-#### web.xml
-Every Java web developer will be familiar with this file. We will give a short explanation of the content here.
-```xml
-<display-name>Germinate Template Database</display-name>
-
-<!-- LISTENERS -->
-<listener>
-	<listener-class>jhi.germinate.server.util.ApplicationListener</listener-class>
-</listener>
-
-<!-- Default page to serve -->
-<welcome-file-list>
-	<welcome-file>germinate.jsp</welcome-file>
-</welcome-file-list>
-
-<!-- CUSTOM ERROR PAGES -->
-<error-page>
-    <error-code>404</error-code>
-    <location>/error/error.jsp</location>
-</error-page>
-```
-
-The code above shows part of the template file. `welcome-file` is the default file that is served to the browser on the first visit. The `error-page` entries define the error pages that Germinate will take care of. All other error pages are handled by Tomcat instead.
-
 ### Web structure
 The most important file in this structure is `germinate.jsp`. This file contains the basic web skeleton of the website, i.e. the overall structure. In this file, you should define external JavaScript files and external css files you want to load in addition to the already contained ones. \`germinate-css.jsp` contains the custom Germinate style sheet. Most of what you find in this file takes care of how the content of the page looks.
 
