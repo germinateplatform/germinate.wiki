@@ -90,16 +90,6 @@
 
 - MySQL 5.6.5 or above is now required to run Germinate.
 - Defining a custom `Germinate.gwt.xml` file is no longer required and supported. Use the `Germinate.Build.Additional.Locales` property in the `config.properties` file to define the locales you want to support in addition to `en_GB`. Refer to the documentation (Section [[Customization]]) for more details.
-- Add the following lines to your `Germinate.gwt.xml` file in your `instance-stuff` folder:
-
-```xml
-<inherits name="org.gwtbootstrap3.GwtBootstrap3NoTheme"/>
-<inherits name="org.gwtbootstrap3.extras.toggleswitch.ToggleSwitch"/>
-<inherits name="org.gwtbootstrap3.extras.notify.Notify"/>
-<inherits name="org.gwtbootstrap3.extras.datepicker.DatePicker"/>
-<inherits name="jhi.gwt.leaflet.GWTLeaflet"/>
-<inherits name="com.google.web.bindery.autobean.AutoBean"/>
-```
 - Move the `crop.svg` from the `instance-stuff/<your-instance>/template/images` folder one level up into the `template` folder.
 - Make sure the property `Germinate.Template.EmailAddress` in `config.properties` is a valid email address and nothing else, no other text, just the email address.
 - The following pages are no longer available as they have been merged with their respective trials version: `categorical-datasets`, `categorical-export`, `geographic-treemap`. To keep functionality working the same, please replace them under `Germinate.AvailablePages` (`config.properties`) with `trials-datasets`, `trials`.

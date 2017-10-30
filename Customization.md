@@ -73,10 +73,6 @@ Germinate.Build.Additional.Locales=de_CH
 After compiling and deploying the project, you should be able to select the new localization from the language selector at the top of the page.
 
 ### Notes
- - The default locale is determined by the browser settings. A fall-back solution can be specified by this entry in the `Germinate.gwt.xml` file:
-```xml
-<set-property-fallback name="locale" value="en_GB" />
-```
  - Not all localization files have to be complete. If translations are missing, they will be substituted by their respective value from the default locale.
 
 ## Internationalized files and images
