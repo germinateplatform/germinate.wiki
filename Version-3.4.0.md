@@ -116,7 +116,6 @@ menu.data.locations=location data
 menu.data.genetic=genetic data
 page.search.group=Groups
 page.shopping.cart.title=Marked items
-widget.pager.items.per.page=Items per page
 column.groups.type=Type
 notification.groups.deleted=Groups successfully deleted.
 page.accessions.browse.download.accession.data=Download accession data
@@ -252,4 +251,5 @@ help.accessions.browse=<p>The core data of Germinate evolves around accessions a
 page.passport.text=<p>This page displays information that we have stored for a particular accession.</p><p>Passport data tends to be quite fragmented so it''s perfectly possible that we have limited data for some lines while others have a full complement.</p><p>Where available we use <a target="_blank" href="http://www.openstreetmap.org/copyright">OpenStreeMap</a> to plot collection data for this accession.</p>
 menu.geography=Locations
 menu.phenotypes=Phenotypes
+widget.pager.items.per.page=Items per page
 ```
