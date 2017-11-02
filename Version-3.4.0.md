@@ -85,6 +85,19 @@
 - **ADD**: Added units column to phenotype stats table.
 - **FIX**: Fixed link in groups table leading to the wrong page.
 - **ADD**: Added code to the build process that makes defining a custom `Germinate.gwt.xml` file redundant. Use the `Germinate.Build.Additional.Locales` property in the `config.properties` file to define the locales you want to support in addition to `en_GB`.
+- **DEL**: Removed no longer required resources.
+- **CHG**: Replaced ekko-lightbox with baguetteBox.
+- **FIX**: Fixed a refresh bug on instances without authentication.
+- **CHG**: Removed FontAwesome in favour of MaterialDesignIcons.
+- **CHG**: Replaced all occurences of FontAwesome class names with MaterialDesignIcon class names.
+- **ADD**: Added climate overlays to heatmap map.
+- **ADD**: Renamed `description` column to `name`, then added a new column called `description` of type `TEXT` that can hold a much longer description. Closes #13.
+- **CHG**: Moved `Germinate.gwt.xml` to root directory. Individual instances don't need to provide their own `Germinate.gwt.xml` anymore. This will make version migration much easier as well.
+- **CHG**: Moved `web.xml` to root directory. Individual instances don't need to provide their own `web.xml` anymore. This will make version migration much easier as well.
+- **CHG**: Modified the `build.xml` to take over some of the responsibility of the `web.xml` and `Germinate.gwt.xml`. It now creates the final versions of these files based on `config.properties` settings.
+- **DEL**: Removed properties from `build.properties` as they are no longer required.
+- **DEL**: Deleted `prepare_debug.xml` as it's no longer needed. There is now a new `debug` target in the main build script.
+
 
 ## Migrating from 3.3.2 to 3.4.0:
 
