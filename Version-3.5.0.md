@@ -3,6 +3,7 @@
 
 - **ADD**: **SAMPLES!** Yes, you read that right, Germinate now supports different levels of entities: Accessions, Plants/Plots and samples. This change has some major implications which will be highlighted in the migration section below.
 - **CHG**: The `allelefrequencydata` table has finally been dropped. 
+- **CHG**: Updated MySQL JDBC driver to fix a bug that would display some special characters wrongly because it was using the wrong encoding.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
