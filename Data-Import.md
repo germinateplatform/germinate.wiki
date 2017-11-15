@@ -47,7 +47,7 @@ Germinate supports the [Dublin Core Metadata Element Set](http://dublincore.org/
 	"coverage": ["2000-2017"],
 	"creator": ["Raubach, Sebastian"],
 	"publisher": ["The James Hutton Institute"],
-	"contributor": null,
+	"contributor": ["Raubach, Sebastian", "Shaw, Paul"],
 	"rights": ["Access limited to everyone except the creator."],
 	"date": ["2017-09-28"],
 	"format": ["text/plain"],
