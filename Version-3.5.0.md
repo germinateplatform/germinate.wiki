@@ -6,6 +6,11 @@
 - **CHG**: Updated MySQL JDBC driver to fix a bug that would display some special characters wrongly because it was using the wrong encoding.
 - **FIX**: Fixed a bug where the genotype export wasn't working if no accession/marker group is available.
 - **CHG**: Updated the data templates and the associated code for the automated data import.
+- **CHG**: Updated data templates to uniformly support the dataset attributes (Dublin Core, Collaborators, etc).
+- **CHG**: Restructured data templates and unified the genetic-maps into the allele-calls file.
+- **CHG**: Updated MySQL JDBC driver to fix a bug that would display some special characters wrongly because it was using the wrong encoding.
+- **FIX**: Fixed a bug where the genotype export wasn't working if no accession/marker group is available.
+- **FIX**: Fixed a bug where trying to upload thousands of new group members via the copy/paste field failed.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
