@@ -11,6 +11,7 @@
 - **CHG**: Updated MySQL JDBC driver to fix a bug that would display some special characters wrongly because it was using the wrong encoding.
 - **FIX**: Fixed a bug where the genotype export wasn't working if no accession/marker group is available.
 - **FIX**: Fixed a bug where trying to upload thousands of new group members via the copy/paste field failed.
+- **CHG**: Added tables `datasetmembers` and `datasetmembertypes` that indicate which accessions/markers are part of which datasets. This is necessary, since these data types are stored externally and we need to be able to figure out which items are in which datasets.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
@@ -19,6 +20,7 @@
    - These new items in `germinatebase` will have the following naming convention: `germinatebase.name` + "-" + `allelefrequencydata.sample_id`, e.g. if the accession is called "Cactuar-1" and the sample "SAMPLE1" then the new item in `germinatebase` is called "Cactuar-1-SAMPLE1".
    - We try to make the update process as automatic as possible, but in this case you need to update your raw data files in order for things to match up. Please identify all `datasets.source_file` values and locate the appropriate data files. Then replace the sample name in the first column with the newly created name from `germinatebase`, then save.
    - If these files are located in Germinate's external data folder, then this is all that's required, if they are bundled with Germinate, then a re-deploy of the app is necessary.
+- Make sure the `datasetmembers` table is populated with information about which accessions/markers are in which datasets.
 - New translatable text has been added. The following properties can be changed in your `Text.properties` file and the according translation files:
 
 ```ini
