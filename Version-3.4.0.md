@@ -108,7 +108,7 @@
 - The following pages are no longer available as they have been merged with their respective trials version: `categorical-datasets`, `categorical-export`, `geographic-treemap`. To keep functionality working the same, please replace them under `Germinate.AvailablePages` (`config.properties`) with `trials-datasets`, `trials`.
 - The shopping cart is now called the marked item list. If you have it enabled in the `config.properties` file under the `Germinate.AvailablePages` item, please replace `cart` with `marked-items`.
 - There's now a new page that can be added to `Germinate.AvailablePages`: `experiment-details`. It shows details about the datasets contained in an experiment.
-- If you have been using the files `registration-agreement-long.html` and `registration-agreement-short.html` in the `instance-stuff/<your-instance>/template` folder, the please reformat the content into a single line and add it to the `Text.properties` file using the new properties (listed below as empty): `page.registration.disclaimer.short.html` and `page.registration.disclaimer.long.html`.
+- If you have been using the files `registration-agreement-long.html` and `registration-agreement-short.html` in the `instance-stuff/<your-instance>/template` folder, the please reformat the content into a single line and add it to the `Text.properties` file using the new properties (listed below as empty): `page.registration.disclaimer.short.html` and `page.registration.disclaimer.long.html`. Make sure to search and replace single quotes `'` with double single quotes `''`.
 - New translatable text has been added. The following properties can be changed in your `Text.properties` file and the according translation files:
 
 ```ini
