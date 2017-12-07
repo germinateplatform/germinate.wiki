@@ -101,7 +101,7 @@
 
 ## Migrating from 3.3.2 to 3.4.0:
 
-- MySQL 5.6.5 or above is now required to run Germinate.
+- MySQL 5.7.17 or above is now required to run Germinate.
 - Defining a custom `Germinate.gwt.xml` file is no longer required and supported. Use the `Germinate.Build.Additional.Locales` property in the `config.properties` file to define the locales you want to support in addition to `en_GB`. Refer to the documentation (Section [[Customization]]) for more details.
 - Move the `crop.svg` from the `instance-stuff/<your-instance>/template/images` folder one level up into the `template` folder.
 - Make sure the property `Germinate.Template.EmailAddress` in `config.properties` is a valid email address and nothing else, no other text, just the email address.
