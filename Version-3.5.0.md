@@ -19,7 +19,7 @@
 
 - The `allelefrequencydata` table is no longer available. If you are storing allele frequency data, please follow these steps:
    - The automatic update process of Germinate will create new entries in `germinatebase` for each distinct `sample_id` in `allelefrequencydata`. These are automatically mapped to their entity parent via the `entityparent_id` column.
-   - These new items in `germinatebase` will have the following naming convention: `germinatebase.name` + "-" + `allelefrequencydata.sample_id`, e.g. if the accession is called "Cactuar-1" and the sample "SAMPLE1" then the new item in `germinatebase` is called "Cactuar-1-SAMPLE1".
+   - These new items in `germinatebase` will have the following naming convention: `germinatebase.name` + "-" + `datasets.id` + "-" + `allelefrequencydata.sample_id`, e.g. if the accession is called "Cactuar-1" and the sample "SAMPLE1" then the new item in `germinatebase` is called "Cactuar-1-SAMPLE1".
    - We try to make the update process as automatic as possible, but in this case you need to update your raw data files in order for things to match up. Please identify all `datasets.source_file` values and locate the appropriate data files. Then replace the sample name in the first column with the newly created name from `germinatebase`, then save.
    - If these files are located in Germinate's external data folder, then this is all that's required, if they are bundled with Germinate, then a re-deploy of the app is necessary.
 - Make sure the `datasetmembers` table is populated with information about which accessions/markers are in which datasets.
