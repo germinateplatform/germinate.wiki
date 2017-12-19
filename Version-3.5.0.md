@@ -13,6 +13,7 @@
 - **FIX**: Fixed rare bug where deleting the only group would throw an exception due to edge case in `AUTO_INCREMENT` reset procedure.
 - **FIX**: Fixed an issue where the dataset table wasn't shown when Germinate was public, but Licenses were available for the datasets in the table.
 - **FIX**: Fixed an issue where the dataset table would show duplicates of datasets if special permissions were given to individual users. The issue was caused by a bug in the dataset metadata task that runs periodically.
+- **CHG**: The genotype export page now only shows those maps that actually share markers with the dataset. Before it showed all the maps even if they had no markers in common with the dataset.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
