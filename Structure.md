@@ -32,4 +32,4 @@ Finally, the `WEB-INF` folder should look familiar to every web developer. It co
 ## Database
 We moved the documentation of the database to an online resource. You can find an overview of all the tables with detailed descriptions at the following location:
 
-**https://ics.hutton.ac.uk/resources/germinate/model/germinate_3_3_2/**
+**https://ics.hutton.ac.uk/resources/germinate/database-docs/**
