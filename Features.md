@@ -251,7 +251,7 @@ TODO
 <dt>Content</dt><dd>The passport page shows all the information we have for a particular accession. This includes its MCPD information, collecting site, pedigree, images, groups, datasets, user annotations, etc.</dd>
 <dt>Page name</dt><dd><code>passport</code></dd>
 <dt>Used data</dt><dd><code>biologicalstatus, collectingsources, countries, germinatebase, institutions, locations, locationtypes, mlsstatus, pedigreedefinitions, pedigreedescriptions, pedigreenotations, pedigrees, storage, storagedata, subtaxa, synonyms, synonymtypes, taxonomies</code></dd>
-<dt>URL parameter</dt><dd><code>accessionId, accessionName, generalIdentifier</code> The id, name or gid of the accession.</dd>
+<dt>URL parameter</dt><dd><code>accessionId, accessionName, generalId</code> The id, name or gid of the accession.</dd>
 </dl>
 
 ### Search
