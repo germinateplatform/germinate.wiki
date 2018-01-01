@@ -67,7 +67,6 @@ This section gives an overview of all the pages that are available for Germinate
 <dt>Content</dt><dd>On this page, the user is able to select which data they want to export from the selected dataset.</dd>
 <dt>Page name</dt><dd><code>allele-freq-export</code></dd>
 <dt>Used data</dt><dd><code>allelefrequencydata, datasets, datasetstates, datasetpermissions, germinatebase, experiments, experimenttypes, groupmembers, groups, maps, mapdefinitions, mapfeaturetypes, markers, markertypes</code></dd>
-<dt>URL parameter</dt><dd><code>allelefreqDatasetIds</code> The id of the allele frequency dataset. Single selection only.</dd>
 </dl>
 
 ### Allele Frequency Results
@@ -118,7 +117,6 @@ This section gives an overview of all the pages that are available for Germinate
 <dt>Content</dt><dd>This page offers various different visualizations for the chemical compound data of the selected datasets. The data can also be downloaded into flat files.</dd>
 <dt>Page name</dt><dd><code>compound-data</code></dd>
 <dt>Used data</dt><dd><code>analysismethod, compounddata, compounds, datasets, germinatebase, synonyms, synonymtypes, units</code></dd>
-<dt>URL parameter</dt><dd><code>compoundDatasetIds</code> The ids of the chemical compound dataset.</dd>
 </dl>
 
 ### Cookie
@@ -162,7 +160,6 @@ This section gives an overview of all the pages that are available for Germinate
 <dt>Content</dt><dd>On this page, the user is able to select which data they want to export from the selected dataset.</dd>
 <dt>Page name</dt><dd><code>genotype-export</code></dd>
 <dt>Used data</dt><dd><code>datasets, datasetstates, datasetpermissions, germinatebase, experiments, experimenttypes, groupmembers, groups, maps, mapdefinitions, mapfeaturetypes, markers, markertypes</code></dd>
-<dt>URL parameter</dt><dd><code>genotypeDatasetIds</code> The id of the genotype dataset.</dd>
 </dl>
 
 ### Geographic Search
@@ -270,7 +267,6 @@ TODO
 <dt>Content</dt><dd>This page offers various kinds of trials data visualization. The user can generate and download charts as well as export the data to a tab-delimited data file.</dd>
 <dt>Page name</dt><dd><code>trials-data</code></dd>
 <dt>Used data</dt><dd><code>countries, datasets, experiments, experimenttypes, germinatebase, locations, locationtypes, phenotypedata, phenotypes, treatments, trialseries, units</code></dd>
-<dt>URL parameter</dt><dd><code>trialsDatasetIds</code> The id of the trials dataset.</dd>
 </dl>
 
 ### Trials datasets
