@@ -27,9 +27,68 @@ After you imported your data, you might realize that your mapping was incorrect.
 ### Germinate Data Templates
 Over the years we have learned that people really like Microsoft Excel and that most of the data is stored in Excel spreadsheet before it goes into Germinate. To make the best of this fact, we decided to design Excel data templates that specify exactly how your data needs to be formatted for Germinate to import it automatically.
 
-The `datatemplates` folder in the Germinate source code contains templates for genotypic data, genetic maps, germplasm passport data, pedigree information and trials data. Each of the files contains detailed information about how we require the data to be formatted.
+The `datatemplates` folder in the Germinate source code contains templates for genotypic data, germplasm passport data, pedigree information and trials data. Each of the files contains detailed information about how we require the data to be formatted.
 
-TODO: Explain command line
+#### Command line
+All data templates need to be imported using the command line and the Germinate code base. Please get the code from GitHub and compile it using the Ant target `build-importer-jar`.
+
+To run the importer code from the command line, please use the following as the basis for all the import commands:
+
+```bash
+java -cp germinate-importer.jar IMPORTER
+     -i=FILE
+     -s=SERVERHOST
+     -d=DATABASENAME
+     -u=DATABASEUSER
+     -p=DATABASEPASSWORD
+     -r=READER
+```
+
+`IMPORTER`, `FILE` and `READER` will vary depending on which data you want to import.
+
+#### Passport data
+The data template for passport data is based on the [Multi-Crop Passport Descriptors](https://www.bioversityinternational.org/e-library/publications/detail/faobioversity-multi-crop-passport-descriptors-v21-mcpd-v21/) defined by the FAO. Please refer to their document for guidelines on how to use each field.
+
+Run the base command with these parameters:
+```bash
+jhi.germinate.util.importer.mcpd.McpdImporter
+     -i="/absolute/path/to/germplasm-mcpd.xlsx"
+     -r=jhi.germinate.util.importer.mcpd.ExcelMcpdReader
+```
+
+Where `jhi.germinate.util.importer.mcpd.McpdImporter` is the `IMPORTER`.
+
+#### Trials data
+The phenotypic data template is the most complex data template. It contains multiple tabs that deal with information about the dataset metadata, collaborators, locations, phenotypes, phenotype values and recording dates.
+
+- The "METADATA" tab corresponds to the Dublin Core Metadata Element Set (see section below), so please refer to their documentation for guidance.
+- The "LOCATION" tab can be used to specify the location at which this experiment has been conducted.
+- The "COLLABORATORS" tab should be used to acknowledge everyone who has contributed to this dataset.
+- The other tabs all have examples that should illustrate how to use them.
+
+Run the base command with these parameters:
+```bash
+jhi.germinate.util.importer.phenotype.PhenotypeDataImporter
+     -i="/absolute/path/to/trials-data.xlsx"
+     -r=jhi.germinate.util.importer.phenotype.ExcelPhenotypeDataReader
+```
+
+Where `jhi.germinate.util.importer.phenotype.PhenotypeDataImporter` is the `IMPORTER`.
+
+#### Genotypic data
+- The "METADATA" tab corresponds to the Dublin Core Metadata Element Set (see section below), so please refer to their documentation for guidance. There are some additional fields below the dublin core that can be used. Their definition should explain what their purpose is.
+- The "LOCATION" tab can be used to specify the location at which this experiment has been conducted.
+- The "COLLABORATORS" tab should be used to acknowledge everyone who has contributed to this dataset.
+- The data tab has an example that should illustrate how to use it.
+
+Run the base command with these parameters:
+```bash
+jhi.germinate.util.importer.genotype.GenotypeDataImporter
+     -i="/absolute/path/to/allele-calls.xlsx"
+     -r=jhi.germinate.util.importer.genotype.ExcelGenotypeDataReader
+```
+
+Where `jhi.germinate.util.importer.genotype.GenotypeDataImporter` is the `IMPORTER`.
 
 ## Data Standards
 
