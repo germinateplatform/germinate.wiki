@@ -30,8 +30,7 @@ Germinate uses third-party software libraries to extend its functionality. The f
 ## Font frameworks
 
 <dl>
-<dt>Font Awesome</dt><dd>This is a truly awesome framework containing loads of pictographic icons that we use throughout Germinate. They are fully scalable which makes them a perfect replacement for raster images. <a href="https://github.com/FortAwesome/Font-Awesome">https://github.com/FortAwesome/Font-Awesome</a></dd>
-<dt>Material Design Icons</dt><dd>Material Design Icons is an icon set inspired by Google's Material Design guidelines. We use it in addition to Font Awesome within Germinate. <a href="https://github.com/Templarian/MaterialDesign">https://github.com/Templarian/MaterialDesign</a></dd>
+<dt>Material Design Icons</dt><dd>Material Design Icons is an icon set inspired by Google's Material Design guidelines. We use it throughout Germinate. <a href="https://github.com/Templarian/MaterialDesign">https://github.com/Templarian/MaterialDesign</a></dd>
 </dl>
 
 ## Java libraries
