@@ -19,6 +19,7 @@
 - **FIX**: Fixed a bug related to climate data. Min, max and avg were selected across all the data, not just the selected dataset.
 - **ADD**: Added the option to toggle the side menu even on larger screens to make the main page full-width.
 - **CHG**: Changed the naming convention for files downloaded from Germinate. So far, they received a name representing the timestamp at which they were downloaded. However, this didn't give any indication about what kind of data it contains and which dataset is part of it. This has now been changed, such that the file has a prefix that describes the type of data it contains as well as an infix that shows the datasets that have been used to generate the file. To guarantee uniqueness of filenames, a UUID is attached as the postfix.
+- **ADD**: Added data importer for `Compound` and `CompoundData` files.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
