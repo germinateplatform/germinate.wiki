@@ -75,6 +75,23 @@ jhi.germinate.util.importer.phenotype.PhenotypeDataImporter
 
 Where `jhi.germinate.util.importer.phenotype.PhenotypeDataImporter` is the `IMPORTER`.
 
+#### Compound data
+The compound data template is similarly complex to the trials data template. It contains multiple tabs that deal with information about the dataset metadata, collaborators, locations, compounds, compound values and recording dates.
+
+- The "METADATA" tab corresponds to the Dublin Core Metadata Element Set (see section below), so please refer to their documentation for guidance.
+- The "LOCATION" tab can be used to specify the location at which this experiment has been conducted.
+- The "COLLABORATORS" tab should be used to acknowledge everyone who has contributed to this dataset.
+- The other tabs all have examples that should illustrate how to use them.
+
+Run the base command with these parameters:
+```bash
+jhi.germinate.util.importer.compound.CompoundDataImporter
+     -i="/absolute/path/to/compound-data.xlsx"
+     -r=jhi.germinate.util.importer.phenotype.ExcelCompoundDataReader
+```
+
+Where `jhi.germinate.util.importer.compound.CompoundDataImporter` is the `IMPORTER`.
+
 #### Genotypic data
 - The "METADATA" tab corresponds to the Dublin Core Metadata Element Set (see section below), so please refer to their documentation for guidance. There are some additional fields below the dublin core that can be used. Their definition should explain what their purpose is.
 - The "LOCATION" tab can be used to specify the location at which this experiment has been conducted.
