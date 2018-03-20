@@ -1,4 +1,4 @@
-Welcome to the Germinatewiki! Please use the side menu to navigate to the page you are interested in.
+Welcome to the Germinate wiki! Please use the side menu to navigate to the page you are interested in.
 
 For more information on Germinate, or to download the application, please visit the [Germinate website](http://ics.hutton.ac.uk/get-germinate).
 
