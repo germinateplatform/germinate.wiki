@@ -34,7 +34,7 @@ To download the code, please use your favourite Git client and create a clone of
 
 Before you start configuring your instance of Germinate, take a copy of the folder `instance-stuff/template` into the folder `instance-stuff/<your germinate instance>`. This folder and its contents are explained in Section [["Structure"|Structure]].
 
-Both applications contain a file called `build.xml` which is the Apache Ant build script as well as an associated `build.properties` file. These files are used to compile and deploy the application. Edit the `build.properties` file and replace the placeholder username and password with your Apache Tomcat username and password. Replace the placeholder for your web server as well.
+Both applications contain a file called `build.xml` which is the Apache Ant build script as well as an associated `build.template.properties` file. These files are used to compile and deploy the application. Rename the `build.template.properties` file to `build.properties`. Edit the `build.properties` file and replace the placeholder username and password with your Apache Tomcat username and password. Replace the placeholder for your web server as well.
 
 ```ini
 # Ant properties for building the GWT app
