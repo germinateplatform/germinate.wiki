@@ -43,6 +43,8 @@ Germinate.Gallery.Images.Per.Page=<determines the number of images per page>
 GoogleAnalytics.Enabled=<should google analytics be enabled?>
 GoogleAnalytics.TrackingId=<the google analytics tracking id>
 
+Germinate.Download.Tracking.Enabled=<should download events be tracked?>
+
 CookieNotifier.Enabled=<should the cookie notifier for EU cookie law be enabled?>
 
 Germinate.Build.Additional.Locales=<any additional locales that you would like to support>
@@ -91,6 +93,7 @@ We will now explain the meaning and possible settings of all the items. Non-opti
 <dt><code>Germinate.UploadSizeLimitMB</code> [Float], default: 0.5</dt><dd>The file size limit of uploads in MB.</dd>
 <dt><code>GoogleAnalytics.Enabled</code> [true | false], default: <code>false</code></dt><dd>Germinate supports Google Analytics. Page navigation as well as user interactions will be tracked if this property is set to <code>true</code>.</dd>
 <dt><code>GoogleAnalytics.TrackingId</code>&deg; [String]</dt><dd>The tracking id provided by Google Analytics.</dd>
+<dt><code>Germinate.Download.Tracking.Enabled</code> [true | false], default: <code>false</code></dt><dd></dd>
 <dt><code>CookieNotifier.Enabled</code> [true | false], default: <code>false</code></dt><dd>In accordance with the EU Cookie Law we provide a notify banner at the bottom of the page that informs users that we use cookies. Set this to <code>false</code> to disable this banner.</dd>
 <dt><code>Germinate.AvailablePages</code>* [CSV]</dt><dd>Not all pages are useful for all instances of Germinate. List the names of those pages that should be available for this instance in a comma-separated fashion, e.g. <code>climate, megaEnvironments, gallery</code>.</dd>
 <dt><code>Germinate.ShowHomeOnLogin</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the login page will show the content of the home page as well. If set to <code>false</code>, the login page will only contain the text fields for the username and password.</dd>
