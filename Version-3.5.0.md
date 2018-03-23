@@ -36,8 +36,8 @@ column.accessions.entity.type=Entity type
 page.passport.entity.title=Entity data
 column.markers.type.description=Marker Type
 menu.settings=Settings
-widget.user.tracking.name=Full name
-widget.user.tracking.email=Email address
-widget.user.tracking.institution=Institution
-widget.user.tracking.explanation=Can you let us know what you intend to use this data for in your research?
+widget.dataset.user.tracking.name=Full name
+widget.dataset.user.tracking.email=Email address
+widget.dataset.user.tracking.institution=Institution
+widget.dataset.user.tracking.explanation=Can you let us know what you intend to use this data for in your research?
 ```
