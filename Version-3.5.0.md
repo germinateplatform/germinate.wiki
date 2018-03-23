@@ -35,4 +35,5 @@
 column.accessions.entity.type=Entity type
 page.passport.entity.title=Entity data
 column.markers.type.description=Marker Type
+menu.settings=Settings
 ```
