@@ -100,12 +100,23 @@ Where `jhi.germinate.util.importer.compound.CompoundDataImporter` is the `IMPORT
 
 Run the base command with these parameters:
 ```bash
-jhi.germinate.util.importer.genotype.GenotypeDataImporter
+jhi.germinate.util.importer.genotype.ExcelGenotypeDataImporter
      -i="/absolute/path/to/allele-calls.xlsx"
      -r=jhi.germinate.util.importer.genotype.ExcelGenotypeDataReader
 ```
 
-Where `jhi.germinate.util.importer.genotype.GenotypeDataImporter` is the `IMPORTER`.
+Where `jhi.germinate.util.importer.genotype.ExcelGenotypeDataImporter` is the `IMPORTER`.
+
+Or for files with large number of markers, please store your data in the same format as the `DATA` tab in a tab-separated text file and run this command:
+
+Run the base command with these parameters:
+```bash
+jhi.germinate.util.importer.genotype.TabDelimitedGenotypeDataImporter
+     -i="/absolute/path/to/allele-calls.txt"
+     -r=jhi.germinate.util.importer.genotype.TabDelimitedGenotypeDataReader
+```
+
+Where `jhi.germinate.util.importer.genotype.TabDelimitedGenotypeDataImporter` is the `IMPORTER`.
 
 ## Data Standards
 
