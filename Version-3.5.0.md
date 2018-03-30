@@ -40,5 +40,6 @@ widget.dataset.user.tracking.name=Full name
 widget.dataset.user.tracking.email=Email address
 widget.dataset.user.tracking.institution=Institution
 widget.dataset.user.tracking.explanation=Can you let us know what you intend to use this data for in your research?
+widget.dataset.selected=Selected datasets
 page.allelefreq.title=Allele frequency data
 ```
