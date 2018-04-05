@@ -43,6 +43,10 @@ widget.dataset.user.tracking.explanation=Can you let us know what you intend to 
 widget.dataset.selected=Selected datasets
 page.allelefreq.title=Allele frequency data
 operators.in.set=In set
+widget.dataset.user.tracking.explanation.option.basic.research=Basic research (molecular biology, QTL studies, GWAS, phylogenetics, molecular ecology, etc.)
+widget.dataset.user.tracking.explanation.option.prebreeding=Pre-breeding (introgression line development, germplasm evaluation etc.)
+widget.dataset.user.tracking.explanation.option.breeding.cultivar=Breeding and cultivar development
+widget.dataset.user.tracking.explanation.option.other=Other (please specify)
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
