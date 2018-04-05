@@ -52,8 +52,8 @@ operators.in.set=In set
 # whereas the text supports HTML and is shown below.
 widget.dataset.title.allelefreq=Allele Frequency Data Export
 widget.dataset.text.allelefreq=<p>Please select a dataset for the export process.</p>
-widget.dataset.title.genotype=Genotypic Data Export
-widget.dataset.text.genotype=<p>Please select a dataset for the export process.</p>
+widget.dataset.title.genotypes=Genotypic Data Export
+widget.dataset.text.genotypes=<p>Please select a dataset for the export process.</p>
 widget.dataset.title.trials=Trials Data Export
 widget.dataset.text.trials=<p>Please select a dataset for the export process.</p>
 widget.dataset.title.compound=Compound Data Export
