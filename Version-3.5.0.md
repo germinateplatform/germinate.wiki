@@ -60,4 +60,7 @@ widget.dataset.title.compound=Compound Data Export
 widget.dataset.text.compound=<p>Please select a dataset for the export process.</p>
 widget.dataset.title.climate=Climate Data Export
 widget.dataset.text.climate=<p>Please select a dataset for the export process.</p>
+
+# Other changes
+tour.introduction.share.text=Click on this to reveal the supported ways of sharing this page with your colleagues/friends/...
 ```
