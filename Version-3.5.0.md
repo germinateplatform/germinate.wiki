@@ -44,3 +44,20 @@ widget.dataset.selected=Selected datasets
 page.allelefreq.title=Allele frequency data
 operators.in.set=In set
 ```
+
+- Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
+
+```ini
+# These have been split into title and text now. The title is simple text, no HTML and is shown as the page title,
+# whereas the text supports HTML and is shown below.
+widget.dataset.title.allelefreq=Allele Frequency Data Export
+widget.dataset.text.allelefreq=<p>Please select a dataset for the export process.</p>
+widget.dataset.title.genotype=Genotypic Data Export
+widget.dataset.text.genotype=<p>Please select a dataset for the export process.</p>
+widget.dataset.title.trials=Trials Data Export
+widget.dataset.text.trials=<p>Please select a dataset for the export process.</p>
+widget.dataset.title.compound=Compound Data Export
+widget.dataset.text.compound=<p>Please select a dataset for the export process.</p>
+widget.dataset.title.climate=Climate Data Export
+widget.dataset.text.climate=<p>Please select a dataset for the export process.</p>
+```
