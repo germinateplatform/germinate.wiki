@@ -20,6 +20,15 @@
 - **ADD**: Added the option to toggle the side menu even on larger screens to make the main page full-width.
 - **CHG**: Changed the naming convention for files downloaded from Germinate. So far, they received a name representing the timestamp at which they were downloaded. However, this didn't give any indication about what kind of data it contains and which dataset is part of it. This has now been changed, such that the file has a prefix that describes the type of data it contains as well as an infix that shows the datasets that have been used to generate the file. To guarantee uniqueness of filenames, a UUID is attached as the postfix.
 - **ADD**: Added data importer for `Compound` and `CompoundData` files.
+- **FIX**: Fixed a few synonym related bugs.
+- **CHG**: Introduced a new error page design.
+- **ADD**: Added dataset ids to the filenames of all temporary files. The filename now contains the category of data type and the included datasets.
+- **ADD**: Added optional dataset access log. This keeps track of which user accessed which dataset when. If Germinate operates in public mode, it'll ask the user for their details before they can use the dataset.
+- **ADD**: Added a section titled "Selected datasets" on all the data export pages to make it clear which datasets have been selected on the previous screen.
+- **FIX**: Fixed a bug where multiple login attempts were send in short succession even if the user only tried to log in once. This didn't have any implications on general operation, but wasn't necessary and could make debugging of the login procedure a bit cumbersome.
+- **CHG**: Significantly improved performance of genotypic data export. Before, it was slowed down by parts of the code that generates the genetic map.
+- **ADD**: Added code to the Germinate data import package to easily import genetic data from tab-delimited files instead of just Excel. This was necessary due to the Excel's limitations to the number of columns (16384). The tab-delimited file should be in the same format as the `DATA` sheet of the Excel template.
+- **ADD**: Re-introduced the static link feature for datasets. Germinate now providing static links to the dataset selection page instead of the actual export page, but then shows the dataset table filtered down to only show the datasets with ids that are provided in the URL. The user can then decide if they want to use this dataset (and accept the license, if any) or if they just want to remove the filter to see all datasets. Closes #19.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
