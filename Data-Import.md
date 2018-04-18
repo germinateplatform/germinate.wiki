@@ -32,7 +32,7 @@ The `datatemplates` folder in the Germinate source code contains templates for g
 #### Command line
 All data templates need to be imported using the command line and the Germinate code base. Please get the code from GitHub and compile it using the Ant target `build-importer-jar`.
 
-To run the importer code from the command line, please use the following as the basis for all the import commands:
+To run the importer code from the command line (**Make sure the `.jar` file is located in the root directory of the Germinate source code**), please use the following as the basis for all the import commands:
 
 ```bash
 java -cp germinate-importer.jar IMPORTER
