@@ -58,6 +58,7 @@ widget.dataset.user.tracking.explanation.option.breeding.cultivar=Breeding and c
 widget.dataset.user.tracking.explanation.option.education=Education
 widget.dataset.user.tracking.explanation.option.direct.use=Direct use of germplasm for production
 widget.dataset.user.tracking.explanation.option.other=Other (please specify)
+column.passport.pdci=PDCI
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
