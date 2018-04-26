@@ -29,7 +29,7 @@
 - **CHG**: Significantly improved performance of genotypic data export. Before, it was slowed down by parts of the code that generates the genetic map.
 - **ADD**: Added code to the Germinate data import package to easily import genetic data from tab-delimited files instead of just Excel. This was necessary due to the Excel's limitations to the number of columns (16384). The tab-delimited file should be in the same format as the `DATA` sheet of the Excel template.
 - **ADD**: Re-introduced the static link feature for datasets. Germinate now providing static links to the dataset selection page instead of the actual export page, but then shows the dataset table filtered down to only show the datasets with ids that are provided in the URL. The user can then decide if they want to use this dataset (and accept the license, if any) or if they just want to remove the filter to see all datasets. Closes #19.
-- **ADD**: Added [Passport Data Completeness Index](https://dx.doi.org/10.1017/S1479262111000682) (PDCI) scores to the database. These are re-calculated every hour and displayed in every table that contains accessions as well as on the passport page.
+- **ADD**: Added [Passport Data Completeness Index](https://dx.doi.org/10.1017/S1479262111000682) (PDCI) scores to the database. These are re-calculated every hour and displayed in every table that contains accessions as well as on the passport page. This feature can be disabled by setting `Germinate.PDCI.Enabled` to `false`.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
