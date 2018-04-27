@@ -63,6 +63,11 @@ column.passport.pdci=PDCI
 page.passport.pdci.title=Passport Data Completeness Index
 page.passport.pdci.score=<b>The score of this item is: {0}/10</b>
 page.passport.pdci.explanation=<p>This passport data completeness index (PDCI) uses the presence or absence of data points in the documentation of a genebank accession, taking into account the presence or value of other data points. For example, a wild accession should have a well-defined collection site but no variety name. Any type of accession, wild, landrace, breeding material or modern variety, can attain a maximal score of ten for this index.</p><p>Theo van Hintum, Frank Menting and Elisabeth van Strien (2011). <b>Quality indicators for passport data in ex situ genebanks.</b> Plant Genetic Resources, 9, pp 478-485. doi: <a href='https://dx.doi.org/10.1017/S1479262111000682' target='_blank'>10.1017/S1479262111000682</a></p>
+widget.password.strength.zero=Your password is too guessable.
+widget.password.strength.one=Your password is very guessable.
+widget.password.strength.two=Your password is somewhat guessable.
+widget.password.strength.three=Your password is safely unguessable.
+widget.password.strength.four=Your password is very unguessable.
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
