@@ -35,6 +35,7 @@
 - **ADD**: Added file size information to download widgets for files that have already been generated at this point in time. Dynamically generated files do not have this information, since it's not known yet.
 - **ADD**: Added password strength indicator to registration page based on [zxcvbn](https://github.com/dropbox/zxcvbn). Passwords with a score of 0 or 1 are rejected.
 - **ADD**: Added data point count column to phenotype overview data table.
+- **ADD**: Added a placeholder for text and possible links to privacy policy statements. This was added to conform with the GDPR requirements. Germinate does not ship with a pre-defined privacy policy, because the requirements for each instance of Germinate will be different. You will have to determine what the requirements for your use are and then add this information to the property `widget.privacy.policy.information`. A short paragraph with a link to the full privacy policy is possible by defining the value as HTML.
 
 ## Migrating from 3.4.0 to 3.5.0:
 
@@ -74,6 +75,7 @@ widget.password.strength.two=Your password is somewhat guessable.
 widget.password.strength.three=Your password is safely unguessable.
 widget.password.strength.four=Your password is very unguessable.
 notification.registration.password.weak=Your password is too weak.
+widget.privacy.policy.information=
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
