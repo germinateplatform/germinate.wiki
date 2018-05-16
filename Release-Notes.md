@@ -1,5 +1,9 @@
 # Release Notes
 
+To get the latest release, please go to the [releases page](../../releases).
+
+## Latest releases
+
   - [[Version 3.5.0]]
   - [[Version 3.4.0]]
   - [[Version 3.3.2]]
