@@ -106,15 +106,6 @@ You should see something similar to the figure above. Click on the button labell
 
 Clicking on the `Path` link in the first column of the overview table should redirect you to Germinate and Gatekeeper respectively.
 
-<!--
-## Running the Germinate Docker image
-If none of the previous options seem to be for you, we distribute our demonstration version of Germinate as a Docker image that you can run and try out yourself. This image is meant to be used as a first point of contact with Germinate. It allows you to run Germinate locally without having to install it. You can then explore the web interface and try out all the features that Germinate has to offer.
-
-Detailed instructions for this Docker image are available online at:
-
-**https://ics.hutton.ac.uk/germinate/germinate-docker-image/**
--->
-
 ## Germinate Gatekeeper Admin
 
 [[images/setup-create-admin.png]]

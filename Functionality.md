@@ -54,7 +54,7 @@ Adding members to an existing group can be achieved in two ways. You can upload 
 
 Groups can be made public so that other users have the option to use them as well. If you decide to make your group public, toggle the switch button shown in Figure B (Groups page).
 
-### Marked item lists}
+### Marked item lists
 Another useful feature of Germinate is the concept of _marked item lists_. A marked item is either an accession, a marker or a location that is of interest to the user. While you are browsing the page, a lot of the tables will have a checkbox column as the last column which you can use to mark certain items. Germinate will keep track of these items for you.
 
 [[images/functionality-item-list-dropdown.png]]

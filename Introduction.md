@@ -17,4 +17,4 @@ Invergowrie,
 Dundee,
 DD2 5DA, UK.
 
-We also have a website (https://ics.hutton.ac.uk/get-germinate) that we keep up to date with current developments of Germinate and all our other analysis and visualization tools and you can follow us on Twitter [@cropgeeks](http://twitter.com/cropgeeks).
+We also have a website (https://ics.hutton.ac.uk/get-germinate) that we keep up to date with current developments of Germinate and all our other analysis and visualization tools and you can follow us on Twitter [@cropgeeks](http://twitter.com/cropgeeks) or [@HuttonICS](http://twitter.com/huttonics).

@@ -27,6 +27,7 @@ Germinate uses third-party software libraries to extend its functionality. The f
 <dl>
 <dt>Bootstrap</dt><dd>Bootstrap is one of the most popular web front-end frameworks out there. It provides HTML- and CSS-based templates for interface components and layouts alongside JavaScript extensions for additional functionality. <a href="https://github.com/twbs/bootstrap">https://github.com/twbs/bootstrap</a></dd>
 <dt>Bootstrap-xxs</dt><dd>Bootstrap-xxs adds a smaller size to Bootstrap's grid system. <a href="https://github.com/auipga/bootstrap-xxs">https://github.com/auipga/bootstrap-xxs</a></dd>
+<dt>flag-icon-css</dt><dd>These flags are used throughout the website wherever a country is represented.. <a href="https://github.com/lipis/flag-icon-css">https://github.com/lipis/flag-icon-css</a></dd>
 </dl>
 
 ## Font frameworks
@@ -52,6 +53,7 @@ Germinate uses third-party software libraries to extend its functionality. The f
 <dt>jBCrypt</dt><dd>jBCrypt is a Java implementation of the OpenBSD's Blowfish password hashing algorithm. <a href="https://github.com/jeremyh/jBCrypt">https://github.com/jeremyh/jBCrypt</a></dd>
 <dt>JAK</dt><dd>This "Java API for KML" is used when exporting geographic information to KML format. <a href="https://github.com/micromata/javaapiforkml">https://github.com/micromata/javaapiforkml</a></dd>
 <dt>JAXB</dt><dd>Required by JAK. <a href="https://jaxb.java.net/">https://jaxb.java.net/</a></dd>
+<dt>minimal-json</dt><dd>This library is used as part of the data import code. <a href="https://github.com/ralfstx/minimal-json">https://github.com/ralfstx/minimal-json</a></dd>
 <dt>MySQL Connector/J</dt><dd>This is a library that allows us to easily communicate with a MySQL database from Java code.
  <a href="https://github.com/mysql/mysql-connector-j">https://github.com/mysql/mysql-connector-j</a></dd>
 <dt>SimpleXML</dt><dd>We use SimpleXML to parse the custom menu of Germinate easily. <a href="https://github.com/ngallagher/simplexml">https://github.com/ngallagher/simplexml</a></dd>

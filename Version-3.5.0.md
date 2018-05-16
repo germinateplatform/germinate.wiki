@@ -1,6 +1,4 @@
 # New in 3.5.0
-**VERSION 3.5.0 IS STILL IN DEVELOPMENT, PLEASE CONSULT [[Version 3.4.0]] FOR THE CURRENT RELEASE.**
-
 - **ADD**: **SAMPLES!** Yes, you read that right, Germinate now supports different levels of entities: Accessions, Plants/Plots and samples. This change has some major implications which will be highlighted in the migration section below.
 - **CHG**: The `allelefrequencydata` table has finally been dropped. 
 - **CHG**: Updated MySQL JDBC driver to fix a bug that would display some special characters wrongly because it was using the wrong encoding.
@@ -76,6 +74,7 @@ widget.password.strength.three=Your password is safely unguessable.
 widget.password.strength.four=Your password is very unguessable.
 notification.registration.password.weak=Your password is too weak.
 widget.privacy.policy.information=
+page.registration.gatekeeper.info=Gatekeeper is Germinate''s user management system.
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
