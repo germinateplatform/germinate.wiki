@@ -3,3 +3,6 @@
 # New in 'development'
 - **CHG**: Simplified dataset service call, by moving an extra (optional) parameter into the filter object.
 - **CHG**: Changed the name of the Equal operator to Like, because that's what it was doing in the first place, then added a new class Equal that actually checks for equality.
+- **ADD**: Added Germinate, James Hutton Institute and ICS logo to the bottom of the about Germinate page.
+- **CHG**: Converted the about Germinate page into the UiBinder framework.
+- **CHG**: Slightly changed the trials template to have a dropdown box for the unit type. This change is backwards compatible, i.e. the importer code will still work with the old templates.
