@@ -6,3 +6,7 @@
 - **ADD**: Added Germinate, James Hutton Institute and ICS logo to the bottom of the about Germinate page.
 - **CHG**: Converted the about Germinate page into the UiBinder framework.
 - **CHG**: Slightly changed the trials template to have a dropdown box for the unit type. This change is backwards compatible, i.e. the importer code will still work with the old templates.
+- **ADD**: Added horizontal version of the side menu logo to the login page to have the branding there as well.
+
+## Migrating from 3.6.0 to 'DEVELOPMENT':
+ - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
