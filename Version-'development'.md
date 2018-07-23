@@ -7,6 +7,7 @@
 - **CHG**: Converted the about Germinate page into the UiBinder framework.
 - **CHG**: Slightly changed the trials template to have a dropdown box for the unit type. This change is backwards compatible, i.e. the importer code will still work with the old templates.
 - **ADD**: Added horizontal version of the side menu logo to the login page to have the branding there as well.
+- **ADD**: Added tooltips to points in the scatter matrix while maintaining the ability to select points with the rectangle.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
