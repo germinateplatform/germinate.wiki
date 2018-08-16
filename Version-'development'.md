@@ -10,6 +10,17 @@
 - **ADD**: Added tooltips to points in the scatter matrix while maintaining the ability to select points with the rectangle.
 - **CHG**: Slightly changed the way chart legends work. They now don't react to hover events anymore (other than showing a tooltip with the full name of the legend item), but rather work by clicking on them. Clicking on a legend item will toggle the item's visibility, i.e. making it easy to hide and show certain categories.
 - **ADD**: Added two buttons to the legend that can be used to hide and show all categories. This is particularly useful if you want to look at a specific category. In that case you would hide them all first, then show the one you're interested in by clicking on it.
+- **CHG**: Changed automatic scrolling on the groups page to only scroll if the user selected a group or if a new group is created. It won't automatically scroll to the details anymore when the page is revisited after having selected a group earlier.
+- **CHG**: Changed icons and opacity levels on the new legend.
+- **FIX**: Fixed an issue where the selection within the scatter matrix interfered with the show/hide functionality of the legend.
+- **CHG**: Updated MySQL JDBC driver to version 8.0.12.
+- **CHG**: Removed redundant lines from web.template.xml as they're already taken care of with annotations.
+- **CHG**: Moved bootstrap-xxs.css further down the file to give it higher proprity.
+- **FIX**: Fixed missing MlsStatus from MCPD import.
+- **DEL**: Removed no longer required SQLServer JDBC driver.
+- **CHG**: Changed table filter operators to now accurately reflect "equal" and "like" with the first looking for exact matches and the second searching for wildcard matches.
+- **ADD**: Added like/equal selector to main search page.
+- **CHG**: The Excel data importer now supports linking accessions to their countries of origin even if no specific location information is available. A location without lat/lng will be created to link the country and the accession.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
