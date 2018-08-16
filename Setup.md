@@ -6,9 +6,9 @@ In this section, we will explain how to get Germinate up and running. There are 
 
 We try to keep the requirements of Germinate as basic as possible. In order to run Germinate you will need to have the following applications available on your server:
 
- - **Apache Tomcat** (8.0.47 or above) to run the web application
- - **Java** (8 or above) to run Apache Tomcat and the Germinate server side code
- - **MySQL** (5.7.17 or above) or **MariaDB** (10.2.7 or above) database to hold the data
+ - **Apache Tomcat** (>=8.0.47) to run the web application
+ - **Java** (>=8) to run Apache Tomcat and the Germinate server side code
+ - **MySQL** (>=5.7.17 and <8) or **MariaDB** (>=10.2.7) database to hold the data
 
 Please make sure that you have the required applications installed before continuing.
 
