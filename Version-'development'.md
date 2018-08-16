@@ -13,3 +13,8 @@
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
+- New translatable text has been added. The following properties can be changed in your `Text.properties` file and the according translation files:
+
+```ini
+operators.like=Like
+```
