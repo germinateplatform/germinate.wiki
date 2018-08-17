@@ -25,7 +25,7 @@ Finally, you can define date formats for columns that represent dates. As an exa
 After you imported your data, you might realize that your mapping was incorrect. Germinate Daim can undo the most recent import step with one click of a button, to allow you to do your work without worrying that you might mess up the database. If you want to be on the safe side, you can still take a backup of the whole database with your favourite database management tool.
 
 ### Germinate Data Templates
-Over the years we have learned that people really like Microsoft Excel and that most of the data is stored in Excel spreadsheet before it goes into Germinate. To make the best of this fact, we decided to design Excel data templates that specify exactly how your data needs to be formatted for Germinate to import it automatically.
+Over the years we have learned that people really like Microsoft Excel and that most of the data is stored in Excel spreadsheet before it goes into Germinate. To make the best use of this fact, we decided to design Excel data templates that specify exactly how your data needs to be formatted for Germinate to import it automatically.
 
 The `datatemplates` folder in the Germinate source code contains templates for genotypic data, germplasm passport data, pedigree information and trials data. Each of the files contains detailed information about how we require the data to be formatted.
 
