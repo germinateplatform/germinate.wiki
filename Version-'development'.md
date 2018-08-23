@@ -21,6 +21,9 @@
 - **CHG**: Changed table filter operators to now accurately reflect "equal" and "like" with the first looking for exact matches and the second searching for wildcard matches.
 - **ADD**: Added like/equal selector to main search page.
 - **CHG**: The Excel data importer now supports linking accessions to their countries of origin even if no specific location information is available. A location without lat/lng will be created to link the country and the accession.
+- **ADD**: Added example files for a scatter plot.
+- **ADD**: Added onClick behaviour to matrix charts.
+- **ADD**: Added Passport page popup to scatter and matrix charts instead of redirecting to the page. This allows users to explore the passport data of a specific item without having to leave the page.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
