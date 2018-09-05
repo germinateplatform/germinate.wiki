@@ -34,7 +34,9 @@ operators.like=Like
 column.maps.description=Map Description
 menu.user.permissions=User permissions
 page.user.groups.title=User groups
+page.user.groups.text=The table below shows the groups of users that are currently defined. You can add new groups, delete existing groups and add users to or remove users from groups.
 page.dataset.permissions.title=Dataset permissions
+page.dataset.permissions.text=The table below shows all available datasets. After selecting a dataset, you can define which user groups or individual users should have access to this dataset.
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
