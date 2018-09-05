@@ -38,6 +38,6 @@ menu.user.groups=User groups
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
 
 ```ini
-column.maps.description=Map Name
+column.maps.name=Map Name
 widget.table.filter.info=<b>Table filtering supports many different comparisons. ''Equal'' searches for exact matches, while ''Like'', by default, looks for matches starting or ending with the query, but also support the wildcard character ''%''.</b>
 ```
