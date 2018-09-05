@@ -32,7 +32,7 @@
 ```ini
 operators.like=Like
 column.maps.description=Map Description
-page.groups.manage.users=Manage users
+menu.user.groups=User groups
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
