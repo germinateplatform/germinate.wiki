@@ -34,6 +34,7 @@ operators.like=Like
 column.maps.description=Map Description
 menu.user.permissions=User permissions
 page.user.groups.title=User groups
+page.dataset.permissions.title=Dataset permissions
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
