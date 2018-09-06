@@ -41,6 +41,7 @@ column.user.username=Username
 column.user.fullname=Full name
 column.user.email=Email
 column.user.institution=Institution
+page.user.groups.add.user=Add user
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
