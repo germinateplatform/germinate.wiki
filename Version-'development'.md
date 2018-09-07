@@ -43,6 +43,7 @@ column.user.email=Email
 column.user.institution=Institution
 page.user.groups.add.user=Add user
 page.dataset.permissions.dataset=Dataset
+page.groups.current.members=Current group members
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
