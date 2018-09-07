@@ -44,6 +44,10 @@ column.user.institution=Institution
 page.user.groups.add.user=Add user
 page.dataset.permissions.dataset=Dataset
 page.groups.current.members=Current group members
+page.dataset.permissions.users.title=User permissions
+page.dataset.permissions.groups.title=Group permissions
+page.dataset.permissions.current.user.permissions=Current user permissions
+page.dataset.permissions.current.group.permissions=Current group permissions
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
