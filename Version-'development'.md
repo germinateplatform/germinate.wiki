@@ -49,6 +49,7 @@ page.dataset.permissions.groups.title=Group permissions
 page.dataset.permissions.current.user.permissions=Current user permissions
 page.dataset.permissions.current.group.permissions=Current group permissions
 page.dataset.permissions.add.group=Add group
+general.print=Print
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
