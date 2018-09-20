@@ -24,6 +24,7 @@
 - **ADD**: Added example files for a scatter plot.
 - **ADD**: Added onClick behaviour to matrix charts.
 - **ADD**: Added Passport page popup to scatter and matrix charts instead of redirecting to the page. This allows users to explore the passport data of a specific item without having to leave the page.
+- **ADD**: Added click behaviour to PDCI chart. It'll redirect to the accession overview page and filter the table down to only the items within the range of the bar the user clicked on.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
