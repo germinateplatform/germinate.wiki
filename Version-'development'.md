@@ -56,6 +56,7 @@ download.format.html=HTML
 column.dataset.site.name=Location
 column.dataset.country=Country
 operator.in.set=In set
+search.box.tooltip.in.set=Separate items with commas.
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
