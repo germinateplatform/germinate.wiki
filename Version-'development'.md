@@ -55,6 +55,7 @@ general.save=Save
 download.format.html=HTML
 column.dataset.site.name=Location
 column.dataset.country=Country
+operator.in.set=In set
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
