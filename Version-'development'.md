@@ -62,6 +62,7 @@ column.phenotype.unit.name=Unit
 menu.traits=Traits
 page.traits.title=Traits
 page.trait.details.image.title=Images
+page.trait.details.for.trait=Details for trait: {0}
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
