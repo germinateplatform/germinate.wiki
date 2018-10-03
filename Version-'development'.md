@@ -58,6 +58,7 @@ column.dataset.country=Country
 operator.in.set=In set
 search.box.tooltip.in.set=Separate items with commas.
 general.remove=Remove
+column.phenotype.unit.name=Unit
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
