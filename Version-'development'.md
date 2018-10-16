@@ -65,6 +65,7 @@ page.trait.details.image.title=Images
 page.trait.details.for.trait=Details for trait: {0}
 page.maps.heatmap.title=Heatmap
 page.maps.heatmap.text=<p>The diagram below shows the density of markers on each chromosome. Hovering over the diagram will show the closest marker to the mouse position.</p>
+page.login.password.reset.link=Forgot your password?
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
