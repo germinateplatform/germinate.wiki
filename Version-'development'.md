@@ -52,6 +52,8 @@
 - **ADD**: Added dataset download functionality to both the compound dataset table and the generic dataset table to allow datasets to be downloaded in one go from more places.
 - **ADD**: Added "Forgot password" link to the login form in addition to the information on the help page.
 - **ADD**: Added climate data selection dropdown to geographic search page.
+- **CHG**: Changed group page headings to highlight the current group name.
+- **ADD**: Added link from home page to news page.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
