@@ -25,6 +25,33 @@
 - **ADD**: Added onClick behaviour to matrix charts.
 - **ADD**: Added Passport page popup to scatter and matrix charts instead of redirecting to the page. This allows users to explore the passport data of a specific item without having to leave the page.
 - **ADD**: Added click behaviour to PDCI chart. It'll redirect to the accession overview page and filter the table down to only the items within the range of the bar the user clicked on.
+- **FIX**: Fixed a bug in the Hutton banner icon display. It wasn't showing the icons in the correct aspect ratio on some browsers.
+- **CHG**: Added non-numeric phenotypes to phenotype overview table. Min, max, avg and stddev will be empty for them, but at least they are shown.
+- **ADD**: Added user groups and dataset permissions page so that admins can configure these through the web interface rather than the database directly.
+- **ADD**: Added local pedigree chart to the passport page. This shows the accession with its children, parents and grandparents.
+- **DEL**: Removed the compound data chart as it was only ever showing 500 accessions which isn't very useful.
+- **ADD**: Added the option to download or print the license that accompanies a dataset.
+- **ADD**: Added `name` column to maps.
+- **ADD**: Added download button to groups page to download the information about all items in the current group.
+- **ADD**: Added the option to filter tables by `inSet`, i.e. by providing a comma separated list of items.
+- **ADD**: Added the `inSet` option to the search page as well.
+- **CHG**: Simplified internal query building functionality.
+- **CHG**: Unified `taxonomies` and `subtaxa` table.
+- **ADD**: Added initial support for template files in the external data directory.
+- **CHG**: Changed image page so that it's always able to link straight to the details page of any kind (accession, compound, etc.).
+- **ADD**: Added the functionality to have a config.properties file located in the external data directory. The internal one has to be read first to detect the location of the external directory, then Germinate will use the external file to read and write properties.
+- **ADD**: Added dataset version column to all exported data that also contains the dataset name.
+- **CHG**: Changed equal-width and split-point binning bins to be generated solely on the client. There's no need to communicate with the server to generate the bins only for the actual data extraction.
+- **FIX**: Fixed Gradient code. Up till now it wasn't adding the last colour to the gradient at all.
+- **CHG**: Unified two binning charts into a single class.
+- **ADD**: Added initial version of a trait details page and trait overview page. These are analogue to the compound details and compound overview page. It's now possible to define synonyms, images and links for traits.
+- **CHG**: Backticked all table and column names in all the queries. This is to make Germinate future-proof, i.e. if table or column names become reserved words by MySQL in the future, we don't have to worry about this.
+- **ADD**: Added Flapjack's HDF5 interaction files to Germinate.
+- **CHG**: Changed d3.js scatter matrix chart to not show the redundant cells, i.e. the ones that are just mirrored from the other half of the matrix.
+- **ADD**: Added map (genetic/physical) visualization that shows the the markers at their position on the chromosomes. By default tiny chromosomes/scaffolds/etc are excluded if they're less than 1% of the maximal length.
+- **ADD**: Added dataset download functionality to both the compound dataset table and the generic dataset table to allow datasets to be downloaded in one go from more places.
+- **ADD**: Added "Forgot password" link to the login form in addition to the information on the help page.
+- **ADD**: Added climate data selection dropdown to geographic search page.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
