@@ -98,6 +98,7 @@ page.login.password.reset.link=Forgot your password?
 page.passport.pedigree.chart=Pedigree local view
 page.passport.pedigree.chart.sub=Shows grandparents, parents and children only. Red edges represent female parents and blue edges male parents.
 column.dataset.name=Dataset Name
+page.trait.details.datasets.title=Datasets
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
