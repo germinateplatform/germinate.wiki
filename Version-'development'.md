@@ -99,6 +99,9 @@ page.passport.pedigree.chart=Pedigree local view
 page.passport.pedigree.chart.sub=Shows grandparents, parents and children only. Red edges represent female parents and blue edges male parents.
 column.dataset.name=Dataset Name
 page.trait.details.datasets.title=Datasets
+page.trait.details.dataset.text=This table shows all datasets containing the selected trait. Additionally, the number of germplasm for which there is a value for this trait within the current dataset is shown alongside the total number of phenotype values per dataset.
+page.compound.details.dataset.title=Dataset
+page.compound.details.dataset.text=This table shows all datasets containing the selected compound. Additionally, the number of germplasm for which there is a value for this compound within the current dataset is shown alongside the total number of compound values per dataset.
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
