@@ -54,6 +54,13 @@
 - **ADD**: Added climate data selection dropdown to geographic search page.
 - **CHG**: Changed group page headings to highlight the current group name.
 - **ADD**: Added link from home page to news page.
+- **ADD**: Added dataset metadata download widget to phenotype/compound export page as well as experiment details page.
+- **ADD**: Added AdditionalDataWidget to trait/compound details page so that the user can accept additional licenses to see more data.
+- **CHG**: Renamed `description` field of Datasets to `name` and added a new `description` field.
+- **FIX**: Fixed font size being too big on downloaded pedigree charts.
+- **FIX**: Fixed an issue with locale formatted text fields and their get methods not being able to parse numbers with different decimal separators in other locales.
+- **CHG**: SIGNIFICANTLY simplified the set of stored procedures. For germplasm, phenotype and compound export each, three stored procedures could be unified into a single one per type.
+
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
