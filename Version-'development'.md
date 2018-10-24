@@ -105,6 +105,7 @@ page.compound.details.dataset.text=This table shows all datasets containing the 
 widget.dataset.download.attributes=Attributes
 widget.dataset.download.dublin.core=Dublin Core
 widget.dataset.metadata.download.title=Download Metadata
+widget.dataset.metadata.download.text=Please select at least one attribute for which to export the attribute data. Then click on the button below the list.
 notification.attribute.selection.empty=Please select at least one attribute.
 ```
 
