@@ -105,6 +105,7 @@ page.compound.details.dataset.text=This table shows all datasets containing the 
 widget.dataset.download.attributes=Attributes
 widget.dataset.download.dublin.core=Dublin Core
 widget.dataset.metadata.download.title=Download Metadata
+notification.attribute.selection.empty=Please select at least one attribute.
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
