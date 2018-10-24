@@ -104,6 +104,7 @@ page.compound.details.dataset.title=Dataset
 page.compound.details.dataset.text=This table shows all datasets containing the selected compound. Additionally, the number of germplasm for which there is a value for this compound within the current dataset is shown alongside the total number of compound values per dataset.
 widget.dataset.download.attributes=Attributes
 widget.dataset.download.dublin.core=Dublin Core
+widget.dataset.metadata.download.title=Download Metadata
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
