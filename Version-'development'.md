@@ -64,6 +64,7 @@
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
+ - The following new pages are available. If you want to use them, please add them to your `config.properties` property `Germinate.AvailablePages`: `traits`, `trait-details`, `user-permissions`
 - New translatable text has been added. The following properties can be changed in your `Text.properties` file and the according translation files:
 
 ```ini
