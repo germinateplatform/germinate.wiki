@@ -64,7 +64,7 @@
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
- - The following new pages are available. If you want to use them, please add them to your `config.properties` property `Germinate.AvailablePages`: `traits`, `trait-details`, `user-permissions`
+ - The following new pages are available. If you want to use them, please add them to your `config.properties` property `Germinate.AvailablePages`: `traits`, `trait-details`, `trial-site-details`, `user-permissions`
 - New translatable text has been added. The following properties can be changed in your `Text.properties` file and the according translation files:
 
 ```ini
@@ -115,6 +115,9 @@ widget.dataset.download.dublin.core=Dublin Core
 widget.dataset.metadata.download.title=Download Metadata
 widget.dataset.metadata.download.text=Please select at least one attribute for which to export the attribute data. Then click on the download button below the list.
 notification.attribute.selection.empty=Please select at least one attribute.
+page.trialsites.title=Trial Site Details
+page.geography.locations.table.title=Location Table
+column.location.type=Type
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
@@ -122,6 +125,7 @@ notification.attribute.selection.empty=Please select at least one attribute.
 ```ini
 column.maps.name=Map Name
 widget.table.filter.info=<b>Table filtering supports many different comparisons. ''Equal'' searches for exact matches, while ''Like'', by default, looks for matches starting or ending with the query, but also support the wildcard character ''%''.</b>
+column.locations.site.name=Site name
 ```
 
 - Some translatable text has been removed. The following properties can be removed from your `Text.properties` file as they are no longer used:
