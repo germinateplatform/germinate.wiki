@@ -60,6 +60,11 @@
 - **FIX**: Fixed font size being too big on downloaded pedigree charts.
 - **FIX**: Fixed an issue with locale formatted text fields and their get methods not being able to parse numbers with different decimal separators in other locales.
 - **CHG**: SIGNIFICANTLY simplified the set of stored procedures. For germplasm, phenotype and compound export each, three stored procedures could be unified into a single one per type.
+- **CHG**: Replaced Crowdin logo with Lokalise logo.
+- **ADD**: Added lots of new Google Analytics tracking.
+- **ADD**: Added links from locations table to details pages.
+- **ADD**: Added links from data statistics page to filtered dataset table.
+
 
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
