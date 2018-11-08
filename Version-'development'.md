@@ -64,7 +64,11 @@
 - **ADD**: Added lots of new Google Analytics tracking.
 - **ADD**: Added links from locations table to details pages.
 - **ADD**: Added links from data statistics page to filtered dataset table.
-
+- **CHG**: Update database template to reflect the recent changes.
+- **CHG**: Completely rewrote the data template importer code to make it a lot simpler and easier to use. This also reduces code duplication/redundancy.
+- **ADD**: Added a larger example file for each data template.
+- **ADD**: Added a very simple user interface on top of the command line importer code.
+- **ADD**: Added JUnit tests for the data importer code!
 
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
