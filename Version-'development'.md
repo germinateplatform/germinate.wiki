@@ -69,6 +69,7 @@
 - **ADD**: Added a larger example file for each data template.
 - **ADD**: Added a very simple user interface on top of the command line importer code.
 - **ADD**: Added JUnit tests for the data importer code!
+- **ADD**: Added histogram of trait values per dataset to trait details page. Click the histogram icon in the dataset table to get the histogram per dataset.
 
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
