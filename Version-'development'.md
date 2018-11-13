@@ -69,7 +69,9 @@
 - **ADD**: Added a larger example file for each data template.
 - **ADD**: Added a very simple user interface on top of the command line importer code.
 - **ADD**: Added JUnit tests for the data importer code!
-- **ADD**: Added histogram of trait values per dataset to trait details page. Click the histogram icon in the dataset table to get the histogram per dataset.
+- **ADD**: Added value histogram chart to trait and compound details pages. They show the distribution of values for the currently selected trait/compound and dataset. Click the histogram icon in the dataset table to get the histogram per dataset.
+- **CHG**: Rewrote trait and compound data importer to pre-fetch data for duplicate check and also to import the data in a batched fashion of 10k rows at a time instead of each one individually to improve performance.
+- **CHG**: Changed tests to run twice each. The first run imports the data, the second one makes sure that the duplicate checks work as expected, i.e. no data is imported if it already exists.
 
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
