@@ -72,6 +72,8 @@
 - **ADD**: Added value histogram chart to trait and compound details pages. They show the distribution of values for the currently selected trait/compound and dataset. Click the histogram icon in the dataset table to get the histogram per dataset.
 - **CHG**: Rewrote trait and compound data importer to pre-fetch data for duplicate check and also to import the data in a batched fashion of 10k rows at a time instead of each one individually to improve performance.
 - **CHG**: Changed tests to run twice each. The first run imports the data, the second one makes sure that the duplicate checks work as expected, i.e. no data is imported if it already exists.
+- **CHG**: Changed PDCIRunnable to be more efficient. It'll now get the extra data separately instead of joining everything in a huge query. May be slightly slower for small databases, but a lot faster for larger databases.
+- **ADD**: Added accession item marking button to the top of the page. Click the checkbox next to the accession header to mark/unmark an item.
 
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
