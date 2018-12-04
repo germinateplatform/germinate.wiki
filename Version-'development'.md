@@ -74,6 +74,9 @@
 - **CHG**: Changed tests to run twice each. The first run imports the data, the second one makes sure that the duplicate checks work as expected, i.e. no data is imported if it already exists.
 - **CHG**: Changed PDCIRunnable to be more efficient. It'll now get the extra data separately instead of joining everything in a huge query. May be slightly slower for small databases, but a lot faster for larger databases.
 - **ADD**: Added accession item marking button to the top of the page. Click the checkbox next to the accession header to mark/unmark an item.
+- **ADD**: Added image icon to accession table to show if an accession has at least one image associated with it.
+- **CHG**: Changed table filter to use more appropriate operators based on the type of column selected.
+- **CHG**: Changed pedigree chart to only activate zooming once it has focus. This keeps it from zooming if the user scrolls over it.
 
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
