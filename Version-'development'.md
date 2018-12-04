@@ -141,6 +141,7 @@ help.genotypic.export=<p>Genotypic data is exported for either the whole dataset
 page.datasets.histogram.title=Value histogram
 column.accessions.has.image=Has image
 page.trials.data.table.title=Data table
+page.compounds.data.table.title=Data table
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
