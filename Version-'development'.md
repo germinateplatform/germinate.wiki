@@ -140,6 +140,7 @@ help.markers=<p>The marker details page shows all the information associated wit
 help.genotypic.export=<p>Genotypic data is exported for either the whole dataset or a subselection of accessions or markers. This page allows you to select which accession and marker groups should be included in the output and which genetic/physical map they should be exported against. To export the data for all accessions/markers, simply select the first item in the lists.</p><p>If you have items in your marked item list, a button below the selection box can be used to create a group from the list and then use that new group for the export.</p>
 page.datasets.histogram.title=Value histogram
 column.accessions.has.image=Has image
+page.trials.data.table.title=Data table
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
