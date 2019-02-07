@@ -77,7 +77,7 @@
 - **ADD**: Added image icon to accession table to show if an accession has at least one image associated with it.
 - **CHG**: Changed table filter to use more appropriate operators based on the type of column selected.
 - **CHG**: Changed pedigree chart to only activate zooming once it has focus. This keeps it from zooming if the user scrolls over it.
-- **ADD**: Added the option to export the list of marked accessions to an external page. This happens by using the new property `Germinate.Template.Marked.Accessions.Url` (needs to contain `{{ids}}`) and the text property `widget.marked.item.list.accession.export`. A new link will be added to the marked accessions page and clicking it will redirect the user to the given URL where `{{ids}}` has been replaced with a comma-separated list of the marked ids. This may come in handy if you want to send the ids to a seed store or similar tools.
+- **ADD**: Added the option to export the list of marked accessions to an external page. This happens by using the new property `Germinate.Template.Marked.Accessions.Url` (needs to contain `{{ids}}`) and the text property `widget.marked.item.list.accession.export`. A new link will be added to the marked accessions page and clicking it will redirect the user to the given URL where `{{ids}}` has been replaced with a comma-separated list of the marked ids. This may come in handy if you want to send the ids to a seed store or similar tool.
 
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
