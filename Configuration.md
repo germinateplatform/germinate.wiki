@@ -60,6 +60,7 @@ Germinate.Template.Logo.Contains.Link=<does the svg logo contain links?>
 Germinate.Template.Show.Parallax.Banner=<show parallax image banner?>
 
 Germinate.Template.EmailAddress=<contact email email address>
+Germinate.Template.Marked.Accessions.Url=<url template to redirect user with marked accessions>
 
 Germinate.Template.Title=<title of the germinate instance>
 Germinate.Template.DatabaseName=<name of the germinate instance>
@@ -92,20 +93,20 @@ We will now explain the meaning and possible settings of all the items. Non-opti
 <dt><code>Germinate.KeepTemporaryFileForHours</code> [x &isin; N+], default: 24</dt><dd>The number of hours temporary files should be kept for. Temporary files are generated whenever the user wants to download parts of the database. They are kept locally at least for the given amount of hours and after this amount of time they will be deleted the next time a user requests any temporary file.</dd>
 <dt><code>Germinate.UploadSizeLimitMB</code> [Float], default: 0.5</dt><dd>The file size limit of uploads in MB.</dd>
 <dt><code>GoogleAnalytics.Enabled</code> [true | false], default: <code>false</code></dt><dd>Germinate supports Google Analytics. Page navigation as well as user interactions will be tracked if this property is set to <code>true</code>.</dd>
-<dt><code>GoogleAnalytics.TrackingId</code>&deg; [String]</dt><dd>The tracking id provided by Google Analytics.</dd>
+<dt><code>GoogleAnalytics.TrackingId</code>* [String]</dt><dd>The tracking id provided by Google Analytics.</dd>
 <dt><code>Germinate.Download.Tracking.Enabled</code> [true | false], default: <code>false</code></dt><dd>Determines whether Germinate should track downloads of datasets internally. This includes, when Germinate operates without authentication, that users need to provide details about themselves before they can use a dataset. If authentication is enabled, we currently do not track this.</dd>
 <dt><code>CookieNotifier.Enabled</code> [true | false], default: <code>false</code></dt><dd>In accordance with the EU Cookie Law we provide a notify banner at the bottom of the page that informs users that we use cookies. Set this to <code>false</code> to disable this banner.</dd>
-<dt><code>Germinate.AvailablePages</code>* [CSV]</dt><dd>Not all pages are useful for all instances of Germinate. List the names of those pages that should be available for this instance in a comma-separated fashion, e.g. <code>climate, megaEnvironments, gallery</code>.</dd>
+<dt><code>Germinate.AvailablePages</code>&deg; [CSV]</dt><dd>Not all pages are useful for all instances of Germinate. List the names of those pages that should be available for this instance in a comma-separated fashion, e.g. <code>climate, megaEnvironments, gallery</code>.</dd>
 <dt><code>Germinate.ShowHomeOnLogin</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the login page will show the content of the home page as well. If set to <code>false</code>, the login page will only contain the text fields for the username and password.</dd>
 <dt><code>Germinate.Server.Logging.Enabled</code> [true | false], default: <code>true</code></dt><dd>If set to <code>true</code>, exceptions will be logged on the server side. Otherwise, they will only be forwarded to the client and the client decides what to do with them.</dd>
 <dt><code>Germinate.IsUnderMaintenance</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the web interface will be completely disabled, just showing a notification that the system is under maintenance.</dd>
 <dt><code>Germinate.IsReadOnly</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the web interface will not allow the user to perform changes to the database, i.e., the generation/modification of user-created content will be disabled.</dd>
-<dt><code>Germinate.ExternalDataFolder</code>&deg; [Path]</dt><dd>If this property is set, Germinate will use the given path to look for files like images, data files and external applications. If the property is not set, Germinate will use the internal folders. This option can be useful if your data is huge and you don't want to include it in the generated war file, but rather want to store it in a different location on the server. Make sure that Germinate has read and write access to this folder.</dd>
+<dt><code>Germinate.ExternalDataFolder</code>* [Path]</dt><dd>If this property is set, Germinate will use the given path to look for files like images, data files and external applications. If the property is not set, Germinate will use the internal folders. This option can be useful if your data is huge and you don't want to include it in the generated war file, but rather want to store it in a different location on the server. Make sure that Germinate has read and write access to this folder.</dd>
 <dt><code>Germinate.HideIdColumns</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the internal id column will be hidden from all tables.</dd>
 <dt><code>Germinate.Gallery.Images.Per.Page</code> [x &isin; N+], default: 12</dt><dd>This setting determines how many images are shown per page on the gallery page.</dd>
 <dt><code>Germinate.Gallery.Make.Thumbnails.Square</code> [true | false], default: <code>false</code></dt><dd>If set to <code>true</code>, the automatically generated thumbnails of images will be square to keep a uniform look across all thumbnails. The default is <code>false</code> to keep it consistent with previous versions.</dd>
 <dt><code>Germinate.Build.Additional.Locales</code>* [CSV]</dt><dd>A comma separated list of additional locales that you would like to support. See section [[Customization]] for more details.</dd>
-<dt><code>Germinate.Template.CustomMenu</code>&deg; [XML]</dt><dd>This allows you to customize the main menu of Germinate. Please consult Section <a href="#germinate-menu">Germinate Menu</a> for more details and an example.</dd>
+<dt><code>Germinate.Template.CustomMenu</code>* [XML]</dt><dd>This allows you to customize the main menu of Germinate. Please consult Section <a href="#germinate-menu">Germinate Menu</a> for more details and an example.</dd>
 <dt><code>Germinate.Template.CategoricalColors</code> [CSV(HEX)], default: <code>#1f77b4,#ff7f0e,#2ca02c,#d62728,#9467bd,#8c564b,#e377c2,#7f7f7f,#bcbd22,#17becf</code></dt><dd>A list of comma separated HEX color values (including the hash) that are used to color categories in some of the charts.</dd>
 <dt><code>Germinate.Template.GradientColors</code> [CSV(HEX)], default: <code>#000000,#570000,#ff0000,#ffc800,#ffff00,#ffffff</code></dt><dd>A list of comma separated HEX color values (including the hash) that are used for gradients (low to high).</dd>
 <dt><code>Germinate.Template.Social.ShowFacebook</code>[true | false], default: <code>false</code></dt><dd>Set to true if a Facebook share button should appear on the site.</dd>
@@ -113,11 +114,12 @@ We will now explain the meaning and possible settings of all the items. Non-opti
 <dt><code>Germinate.Template.Social.ShowGooglePlus</code>[true | false], default: <code>false</code></dt><dd>Set to true if a Google+ share button should appear on the site.</dd>
 <dt><code>Germinate.Template.Logo.Contains.Link</code> [true | false], default: <code>false</code></dt><dd>Set to <code>true</code> if the main website logo SVG file contains links. In that case, Germinate will disable the default logo link to "home" and prioritize the SVG-internal links.</dd>
 <dt><code>Germinate.Template.Show.Parallax.Banner</code> [true | false], default: <code>true</code></dt><dd>Determines if the parallax scrolling image banner is shown at the top of selected pages or not.</dd>
-<dt><code>Germinate.Template.EmailAddress</code>&deg; [E-Mail]</dt><dd>The email address that will be displayed on the page as a contact address. Make sure that this is an email address only and nothing else.</dd>
+<dt><code>Germinate.Template.EmailAddress</code>* [E-Mail]</dt><dd>The email address that will be displayed on the page as a contact address. Make sure that this is an email address only and nothing else.</dd>
+<dt><code>Germinate.Template.Marked.Accessions.Url</code>* [URL]</dt><dd>This URL template (has to include <code>{{ids}}</code>) will be used to add a link to the marked accessions page that redirects the user to the given URL with <code>{{ids}}</code> replaced with a comma-separated list of the marked accessions.</dd>
 <dt><code>Germinate.Template.Title</code> [String], default: "Germinate"</dt><dd>The text to show in the browser title.</dd>
 <dt><code>Germinate.Template.DatabaseName</code> [String], default: "Germinate Database"</dt><dd>The text to show in the "featured banner" on the page.</dd>
 <dt><code>Path.Java</code> [Path]</dt><dd>The path to the Java installation. This is optional, since Germinate can get it from the JVM it's running in. However, if required, Germinate can be pointed to a different Java version and will use this to run all internal Java calls.</dd>
-<dt><code>Path.R</code>&deg; [Path]</dt><dd>The path to the R installation.</dd>
+<dt><code>Path.R</code>* [Path]</dt><dd>The path to the R installation.</dd>
 </dl>
 
 Any change to these properties will automatically be picked up by Germinate, i.e. no reload of the web interface on Tomcat is required.
