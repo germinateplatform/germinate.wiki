@@ -81,7 +81,9 @@
 - **ADD**: Added the option to mark "entity children" and "entity parents" from any accession table. This means that you can either filter the table down to get the accessions/plant/sample you're interested in and then mark its parents/children, or you can right-click individuals and only mark parents/children of this individual.
 - **CHG**: To declutter the item marking menu, some options have been removed. It's no longer possible to mark/unmark items on a page basis (rather than individually or the whole table). Furthermore, actions that relate to the whole table are only available through the header checkbox (mark/unmark whole table, create group), whereas the context-menu of an individual row shows options related to the individual.
 - **CHG**: Changed the way synonyms are stored. They are now stored as a JSON array rather than individual rows in the synonyms table. To make searching and filtering possible, the search functionalities have been adjusted to work with the new data type.
-
+- **CHG**: Changed the layout of the passport page if a non-accession is selected. In which case, the entity that's selected as well as its parent entity will be shown. To save space, empty sections of the passport page are now not shown.
+- **ADD**: Added the option to define multiple polygons on the location search page.
+- **CHG**: Updated GWT to 2.8.2.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
