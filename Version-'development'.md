@@ -146,6 +146,10 @@ column.accessions.has.image=Has image
 page.trials.data.table.title=Data table
 page.compounds.data.table.title=Data table
 widget.marked.item.list.accession.export=Export accessions
+page.cart.button.add.entity.parents=Mark entity parents
+page.cart.button.remove.entity.parents=Unmark entity parents
+page.cart.button.add.entity.children=Mark entity children
+page.cart.button.remove.entity.children=Unmark entity children
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
