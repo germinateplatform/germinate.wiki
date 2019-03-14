@@ -55,7 +55,6 @@ Germinate.Template.CategoricalColors=<colors used for some of the charts>
 Germinate.Template.GradientColors=<colors used for the gradients>
 Germinate.Template.Social.ShowFacebook=<show facebook share button?>
 Germinate.Template.Social.ShowTwitter=<show twitter share button?>
-Germinate.Template.Social.ShowGooglePlus=<show google+ share button?>
 Germinate.Template.Logo.Contains.Link=<does the svg logo contain links?>
 Germinate.Template.Show.Parallax.Banner=<show parallax image banner?>
 
@@ -111,7 +110,6 @@ We will now explain the meaning and possible settings of all the items. Non-opti
 <dt><code>Germinate.Template.GradientColors</code> [CSV(HEX)], default: <code>#000000,#570000,#ff0000,#ffc800,#ffff00,#ffffff</code></dt><dd>A list of comma separated HEX color values (including the hash) that are used for gradients (low to high).</dd>
 <dt><code>Germinate.Template.Social.ShowFacebook</code>[true | false], default: <code>false</code></dt><dd>Set to true if a Facebook share button should appear on the site.</dd>
 <dt><code>Germinate.Template.Social.ShowTwitter</code>[true | false], default: <code>false</code></dt><dd>Set to true if a Twitter share button should appear on the site.</dd>
-<dt><code>Germinate.Template.Social.ShowGooglePlus</code>[true | false], default: <code>false</code></dt><dd>Set to true if a Google+ share button should appear on the site.</dd>
 <dt><code>Germinate.Template.Logo.Contains.Link</code> [true | false], default: <code>false</code></dt><dd>Set to <code>true</code> if the main website logo SVG file contains links. In that case, Germinate will disable the default logo link to "home" and prioritize the SVG-internal links.</dd>
 <dt><code>Germinate.Template.Show.Parallax.Banner</code> [true | false], default: <code>true</code></dt><dd>Determines if the parallax scrolling image banner is shown at the top of selected pages or not.</dd>
 <dt><code>Germinate.Template.EmailAddress</code>* [E-Mail]</dt><dd>The email address that will be displayed on the page as a contact address. Make sure that this is an email address only and nothing else.</dd>
