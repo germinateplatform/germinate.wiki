@@ -84,6 +84,10 @@
 - **CHG**: Changed the layout of the passport page if a non-accession is selected. In which case, the entity that's selected as well as its parent entity will be shown. To save space, empty sections of the passport page are now not shown.
 - **ADD**: Added the option to define multiple polygons on the location search page.
 - **CHG**: Updated GWT to 2.8.2.
+- **FIX**: Fixed an issue where it was possible to query a e.g. dataset A from the trials/compound data table of dataset B. It would still only return data if the user is allowed to use the dataset, but it may be confusing to return data at all.
+- **FIX**: Fixed an issue where dataset dublin core downloads were not working due to Internet Explorer not supporting the way it was done. To make this work on IE, an actual call to the server had to be implemented rather than just downloading it directly on the client.
+- **ADD**: Added the number of photos to the accessions table rather than just an indication of there being at least one photo.
+- **FIX**: Fixed synonym search for markers.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
