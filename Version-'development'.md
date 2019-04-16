@@ -88,6 +88,9 @@
 - **FIX**: Fixed an issue where dataset dublin core downloads were not working due to Internet Explorer not supporting the way it was done. To make this work on IE, an actual call to the server had to be implemented rather than just downloading it directly on the client.
 - **ADD**: Added the number of photos to the accessions table rather than just an indication of there being at least one photo.
 - **FIX**: Fixed synonym search for markers.
+- **DEL**: Removed duplicate query printing in debug mode when a parallel callback is used.
+- **ADD**: Added more indices to improve the performance of multiple queries significantly.
+- **DEL**: Removed default column sorting on some tables to improve performance, because unnecessary sorting is slow.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
