@@ -161,6 +161,8 @@ page.cart.button.remove.entity.parents=Unmark entity parents
 page.cart.button.add.entity.children=Mark entity children
 page.cart.button.remove.entity.children=Unmark entity children
 column.phenotype.synonyms=Synonyms
+column.help.passport.pdci=Passport Data Completeness Index
+column.help.accessions.entityp.type=This can be "Accession", "Plant/Plot" or "Sample"
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
@@ -169,6 +171,8 @@ column.phenotype.synonyms=Synonyms
 column.maps.name=Map Name
 widget.table.filter.info=<b>Table filtering supports many different comparisons. ''Equal'' searches for exact matches, while ''Like'', by default, looks for matches starting or ending with the query, but also support the wildcard character ''%''.</b>
 column.locations.site.name=Site name
+column.compound.name=Compound Name
+column.phenotype.name=Trait Name
 ```
 
 - Some translatable text has been removed. The following properties can be removed from your `Text.properties` file as they are no longer used:
