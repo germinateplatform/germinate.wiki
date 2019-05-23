@@ -163,6 +163,10 @@ page.cart.button.remove.entity.children=Unmark entity children
 column.phenotype.synonyms=Synonyms
 column.help.passport.pdci=Passport Data Completeness Index
 column.help.accessions.entityp.type=This can be "Accession", "Plant/Plot" or "Sample"
+column.help.pedigree.relationship.type=This can be "F" (female), "M" (male) or "OTHER"
+column.help.dataset.datapoints=Number of individual data points
+column.help.dataset.size=Number of database objects
+column.location.country=Country
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
