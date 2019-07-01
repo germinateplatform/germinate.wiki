@@ -169,6 +169,7 @@ column.help.dataset.size=Number of database objects
 column.location.country=Country
 column.accession.puid=PUID
 column.help.accession.puid=Permanent Unique Identifier
+column.accession.biological.status=Biological status
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
