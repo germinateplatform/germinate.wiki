@@ -172,6 +172,8 @@ column.help.accession.puid=Permanent Unique Identifier
 column.accession.biological.status=Biological status
 widget.table.multi.select.text=Use the checkboxes to select one or more rows.
 widget.list.group.marked.items=Marked items
+page.data.statistics.biological.status.title=Accessions grouped by biological status
+page.data.statistics.biological.status.text=Below you can see the percentage of accessions for each biological status (SAMPSTAT) defined in the Multi-Crop Passport Descriptors (MCPD v2.1). Hovering over a slice will show the actual number of accessions. Clicking on a slice will take you to the accession overview page which will then just show the accessions with this biological status.
 ```
 
 - Some translatable text has been changed. The following properties should be changed in your `Text.properties` file and the according translation files:
