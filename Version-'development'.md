@@ -84,13 +84,21 @@
 - **CHG**: Changed the layout of the passport page if a non-accession is selected. In which case, the entity that's selected as well as its parent entity will be shown. To save space, empty sections of the passport page are now not shown.
 - **ADD**: Added the option to define multiple polygons on the location search page.
 - **CHG**: Updated GWT to 2.8.2.
-- **FIX**: Fixed an issue where it was possible to query a e.g. dataset A from the trials/compound data table of dataset B. It would still only return data if the user is allowed to use the dataset, but it may be confusing to return data at all.
+- **FIX**: Fixed an issue where it was possible to query e.g. dataset A from the trials/compound data table of dataset B. It would still only return data if the user is allowed to use the dataset, but it may be confusing to return data at all.
 - **FIX**: Fixed an issue where dataset dublin core downloads were not working due to Internet Explorer not supporting the way it was done. To make this work on IE, an actual call to the server had to be implemented rather than just downloading it directly on the client.
 - **ADD**: Added the number of photos to the accessions table rather than just an indication of there being at least one photo.
 - **FIX**: Fixed synonym search for markers.
 - **DEL**: Removed duplicate query printing in debug mode when a parallel callback is used.
 - **ADD**: Added more indices to improve the performance of multiple queries significantly.
 - **DEL**: Removed default column sorting on some tables to improve performance, because unnecessary sorting is slow.
+- **FIX**: Increased column limit for dataset metadata fields.
+- **CHG**: Improved performance of scatter matrix plot by removing the live preview of the selection mode. Selection happens at the end.
+- **ADD**: Added table column help icons. References #24. Closes #29.
+- **ADD**: Added code for the import of germplasm entity level information. Closes #30.
+- **CHG**: Added PUID and biological status columns to accession table, removed latitude and longitude columns (filtering on these is better done on the maps anyway).
+- **ADD**: Added the ability to export genotypic/phenotypic/compound data against the list of currently selected accessions/markers. Closes #31.
+- **ADD**: Added image preview to accessions table if an accession has an image.
+- **ADD**: Added biological status pie chart to statistics page to show the distribution of SAMPSTAT (MCPD) values.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
