@@ -99,6 +99,9 @@
 - **ADD**: Added the ability to export genotypic/phenotypic/compound data against the list of currently selected accessions/markers. Closes #31.
 - **ADD**: Added image preview to accessions table if an accession has an image.
 - **ADD**: Added biological status pie chart to statistics page to show the distribution of SAMPSTAT (MCPD) values.
+- **CHG**: Changed phenotype importer to be case-insensitive.
+- **ADD**: Added Plotly.js as a dependency. Refs #32.
+- **CHG**: Changed a lot of charts over to Plotly.js. including the scatter plots, scatter matrices, everything except the taxonomy pie chart on the statistics page, etc. Refs #32.
 
 ## Migrating from 3.6.0 to 'DEVELOPMENT':
  - Create a horizontal version version of the `logo.svg` in the `instance-stuff/<your-instance>/template` folder and save it as `logo-horizontal.svg` in the same folder.
